@@ -1,0 +1,873 @@
+[
+{
+"tipo": "acao",
+"cap": "DIA 4 · O IMPACTO",
+"plano": "Corredor com porta estanque sob luz âmbar de emergência de emergência; um impacto seco faz o metal vibrar e poeira cair do teto. Selo na tela: HORA 78 · OXIGÊNIO: 16%.",
+"s": 0.0,
+"e": 2.0
+},
+{
+"tipo": "fala",
+"cap": "DIA 4 · O IMPACTO",
+"sp": "NARRADOR",
+"texto": "Três mil metros abaixo do mar, oxigênio em dezesseis por cento, e algo enorme acabou de bater no casco.",
+"plano": "Antony de perfil à esquerda no corredor com porta estanque, mão direita apoiada na parede metálica enquanto gotas escorrem de um parafuso. Selo na tela: HORA 78 · OXIGÊNIO: 16%.",
+"i": 0,
+"s": 2.0,
+"e": 7.42
+},
+{
+"tipo": "fala",
+"cap": "DIA 4 · O IMPACTO",
+"sp": "NARRADOR",
+"texto": "Antes de descobrir o que tá lá fora nessa escuridão total, como você veio parar aqui?",
+"plano": "Bia em 3/4 à direita parada ao lado de Antony no corredor com porta estanque, mão esquerda apontando para o teto escuro enquanto a luz âmbar de emergência pisca.",
+"i": 1,
+"s": 7.42,
+"e": 12.28
+},
+{
+"tipo": "fala",
+"cap": "DIA 1 · O CABO ROMPIDO",
+"sp": "NARRADOR",
+"texto": "Setenta e oito horas antes, esse era pra ser só o seu primeiro mês como estagiário de manutenção na Estação Abissal Nereu, a três quilômetros de profundidade.",
+"plano": "Sala de controle bem iluminada; Antony em 3/4 à esquerda sentado diante de um console, mão direita apertando um parafuso pequeno com uma chave de fenda. Selo na tela: HORA 0 · OXIGÊNIO: 100%.",
+"i": 2,
+"s": 12.28,
+"e": 20.28
+},
+{
+"tipo": "fala",
+"cap": "DIA 1 · O CABO ROMPIDO",
+"sp": "NARRADOR",
+"texto": "Aqui embaixo, tudo que mantém você vivo desce por um único cabo grosso ligado ao navio na superfície: energia elétrica, internet, comunicação e o reforço de oxigênio.",
+"plano": "Detalhe de um monitor 2D na sala de controle mostrando a estação no fundo do mar ligada por uma linha verde até o navio lá em cima.",
+"i": 3,
+"s": 20.28,
+"e": 28.68
+},
+{
+"tipo": "fala",
+"cap": "DIA 1 · O CABO ROMPIDO",
+"sp": "BIA",
+"texto": "Parabéns, estagiário. Em três semanas você já sabe apertar um parafuso sem derrubar a base inteira.",
+"plano": "Bia de perfil à direita na sala de controle, andando devagar até parar atrás da cadeira de Antony, mão esquerda segurando uma caneca de metal.",
+"i": 4,
+"s": 28.68,
+"e": 34.6
+},
+{
+"tipo": "fala",
+"cap": "DIA 1 · O CABO ROMPIDO",
+"sp": "ANTONY",
+"texto": "Pelo menos eu faço a luz funcionar, Bia. Você passa o dia inteiro olhando peixe feio pela janela.",
+"plano": "Antony em 3/4 à esquerda na sala de controle, pousando a chave de fenda sobre a bancada e apoiando o cotovelo na mesa.",
+"i": 5,
+"s": 34.6,
+"e": 40.04
+},
+{
+"tipo": "fala",
+"cap": "DIA 1 · O CABO ROMPIDO",
+"sp": "BIA",
+"texto": "Peixe abissal, por favor. E eles têm muito mais elegância que um garoto de dezenove anos de macacão manchado de graxa.",
+"plano": "Bia em 3/4 à direita na sala de controle, sentando na beira da bancada lateral e apoiando a caneca ao lado do teclado.",
+"i": 6,
+"s": 40.04,
+"e": 46.26
+},
+{
+"tipo": "acao",
+"cap": "DIA 1 · O CABO ROMPIDO",
+"plano": "A sala de controle balança forte; a caneca desliza pela bancada e cai no chão enquanto as luzes brancas piscam e um alarme agudo dispara.",
+"s": 46.26,
+"e": 49.4
+},
+{
+"tipo": "fala",
+"cap": "DIA 1 · O CABO ROMPIDO",
+"sp": "NARRADOR",
+"texto": "Sem aviso, um terremoto submarino sacode a placa tectônica debaixo da base. As vigas de aço gemem como osso quebrando.",
+"plano": "Antony de perfil à esquerda na sala de controle, levantando da cadeira e apoiando a mão direita na borda do console para se equilibrar.",
+"i": 7,
+"s": 49.4,
+"e": 56.08
+},
+{
+"tipo": "fala",
+"cap": "DIA 1 · O CABO ROMPIDO",
+"sp": "ANTONY",
+"texto": "Bia, segura firme! A pressão nos sensores externos tá disparando!",
+"plano": "Antony em 3/4 à esquerda na sala de controle, mão direita apontando para a tela onde barras âmbar sobem sem parar.",
+"i": 8,
+"s": 56.08,
+"e": 60.04
+},
+{
+"tipo": "fala",
+"cap": "DIA 1 · O CABO ROMPIDO",
+"sp": "BIA",
+"texto": "Olha o cabo umbilical no mapa! A tensão passou do limite de ruptura!",
+"plano": "Bia de perfil à direita na sala de controle, parada diante do monitor 2D, mão direita tocando a borda da tela onde a linha verde até a superfície se rompe e vira âmbar.",
+"i": 9,
+"s": 60.04,
+"e": 63.58
+},
+{
+"tipo": "acao",
+"cap": "DIA 1 · O CABO ROMPIDO",
+"plano": "Apagão total na sala de controle; após dois segundos, luzes âmbar de emergência acendem no teto. Selo na tela: HORA 0 · OXIGÊNIO: 99%.",
+"s": 63.58,
+"e": 65.56
+},
+{
+"tipo": "fala",
+"cap": "DIA 1 · O CABO ROMPIDO",
+"sp": "NARRADOR",
+"texto": "O cabo com a superfície arrebentou. Em um único segundo, você perde a energia principal, o rádio com o navio e qualquer chance de resgate imediato.",
+"plano": "Plano médio de Antony e Bia em 3/4 na sala de controle sob luz âmbar de emergência, os dois parados diante dos monitores apagados, braços caídos ao lado do corpo.",
+"i": 10,
+"s": 65.56,
+"e": 73.94
+},
+{
+"tipo": "fala",
+"cap": "DIA 1 · O CABO ROMPIDO",
+"sp": "COMANDANTE",
+"texto": "Atenção, sala de controle. Aqui é o Comandante. A comporta do meu módulo travou no protocolo de emergência. Vocês estão inteiros?",
+"plano": "Plano fechado do alto-falante metálico do intercomunicador na parede da sala de controle, com uma luz âmbar piscando ao ritmo da voz grave.",
+"i": 11,
+"s": 73.94,
+"e": 83.18
+},
+{
+"tipo": "fala",
+"cap": "DIA 1 · O CABO ROMPIDO",
+"sp": "ANTONY",
+"texto": "Estamos, Comandante! O cabo da superfície partiu e o rádio morreu. Como a gente avisa o navio pra puxar a gente?",
+"plano": "Antony de perfil à esquerda na sala de controle, andando até a parede do intercomunicador e apertando o botão de fala com a mão direita.",
+"i": 12,
+"s": 83.18,
+"e": 90.08
+},
+{
+"tipo": "fala",
+"cap": "DIA 1 · O CABO ROMPIDO",
+"sp": "COMANDANTE",
+"texto": "Ninguém sobe agora, Antony. Estamos a três mil metros de profundidade. A água lá fora exerce trezentas atmosferas de pressão.",
+"plano": "Plano fechado do intercomunicador na sala de controle enquanto Antony aparece desfocado em 3/4 à esquerda, mão direita ainda no botão.",
+"i": 13,
+"s": 90.08,
+"e": 99.22
+},
+{
+"tipo": "fala",
+"cap": "DIA 1 · O CABO ROMPIDO",
+"sp": "NARRADOR",
+"texto": "Trezentas atmosferas significa trezentos quilos esmagando cada centímetro quadrado do casco. É o peso de um carro inteiro concentrado na ponta do seu dedo.",
+"plano": "Monitor 2D na sala de controle mostrando a planta da estação cercada por setas âmbar pressionando o aço de todos os lados. Selo na tela: HORA 1 · OXIGÊNIO: 97%.",
+"i": 14,
+"s": 99.22,
+"e": 107.52
+},
+{
+"tipo": "fala",
+"cap": "DIA 1 · O CABO ROMPIDO",
+"sp": "COMANDANTE",
+"texto": "As baterias auxiliares seguram o básico por alguns dias. Vão checar o alojamento agora, o sensor de solda disparou no corredor sul.",
+"plano": "Bia em 3/4 à direita na sala de controle, olhando de lado para o intercomunicador enquanto a mão direita pega uma lanterna em cima da mesa.",
+"i": 15,
+"s": 107.52,
+"e": 116.84
+},
+{
+"tipo": "fala",
+"cap": "DIA 1 · O CABO ROMPIDO",
+"sp": "BIA",
+"texto": "Perfeito. Três quilômetros de água querendo amassar a gente igual latinha, e a estação já tá pedindo socorro.",
+"plano": "Bia de perfil à direita caminhando até a saída da sala de controle, mão esquerda apertando o botão verde para abrir a porta estanque.",
+"i": 16,
+"s": 116.84,
+"e": 122.96
+},
+{
+"tipo": "fala",
+"cap": "DIA 1 · O CABO ROMPIDO",
+"sp": "ANTONY",
+"texto": "Vamos logo. Se a junta do alojamento abrir, a gente perde metade dos mantimentos.",
+"plano": "Antony em 3/4 à esquerda andando atrás de Bia na sala de controle, mão direita segurando a alça da mochila de ferramentas.",
+"i": 17,
+"s": 122.96,
+"e": 128.12
+},
+{
+"tipo": "fala",
+"cap": "DIA 1 · O CABO ROMPIDO",
+"sp": "NARRADOR",
+"texto": "Sem cabo, sem contato com a superfície e com um alarme gritando no alojamento, qual pedaço da base vai ceder primeiro?",
+"plano": "Antony e Bia em 3/4 entrando no corredor com porta estanque sob luz âmbar de emergência enquanto a comporta desliza fechando atrás deles. Selo na tela: HORA 2 · OXIGÊNIO: 95%.",
+"i": 18,
+"s": 128.12,
+"e": 134.6
+},
+{
+"tipo": "fala",
+"cap": "DIA 2 · O MÓDULO PERDIDO",
+"sp": "NARRADOR",
+"texto": "Vinte e quatro horas depois do terremoto, a estação inteira estala com o peso do oceano. E o primeiro ponto fraco aparece bem onde você dormia.",
+"plano": "Alojamento estreito com beliches metálicos; Antony em 3/4 à esquerda para na entrada, mão direita segurando a lanterna acesa apontada para a parede do fundo. Selo na tela: HORA 24 · OXIGÊNIO: 74%.",
+"i": 19,
+"s": 134.6,
+"e": 142.14
+},
+{
+"tipo": "fala",
+"cap": "DIA 2 · O MÓDULO PERDIDO",
+"sp": "ANTONY",
+"texto": "Bia, para aí! Não chega perto daquela emenda!",
+"plano": "Antony de perfil à esquerda na entrada do alojamento, mão esquerda estendida para frear Bia, que para logo atrás dele em 3/4.",
+"i": 20,
+"s": 142.14,
+"e": 144.48
+},
+{
+"tipo": "acao",
+"cap": "DIA 2 · O MÓDULO PERDIDO",
+"plano": "Um jato d'água fino como agulha dispara de uma fresta na parede do alojamento sob pressão extrema e corta ao meio o pé de metal de uma cadeira, derrubando-a com estrondo.",
+"s": 144.48,
+"e": 147.7
+},
+{
+"tipo": "fala",
+"cap": "DIA 2 · O MÓDULO PERDIDO",
+"sp": "NARRADOR",
+"texto": "A trezentas atmosferas, um furo do tamanho de um prego não molha você: ele atravessa ferro e carne como uma lâmina industrial.",
+"plano": "Detalhe em 3/4 do jato fino de água branca batendo no piso do alojamento enquanto névoa gelada se espalha ao redor.",
+"i": 21,
+"s": 147.7,
+"e": 154.66
+},
+{
+"tipo": "fala",
+"cap": "DIA 2 · O MÓDULO PERDIDO",
+"sp": "BIA",
+"texto": "Se essa rachadura abrir mais dois milímetros, esse quarto inteiro vira panqueca em meio segundo! Volta pro corredor!",
+"plano": "Bia de perfil à direita recuando rápido para o corredor com porta estanque, mão direita apoiada no batente de aço.",
+"i": 22,
+"s": 154.66,
+"e": 161.18
+},
+{
+"tipo": "fala",
+"cap": "DIA 2 · O MÓDULO PERDIDO",
+"sp": "ANTONY",
+"texto": "Tô travando a comporta! Sai da linha da porta!",
+"plano": "Antony em 3/4 à esquerda no corredor com porta estanque, mão direita apertando com força o botão âmbar de selamento ao lado da entrada do alojamento.",
+"i": 23,
+"s": 161.18,
+"e": 164.08
+},
+{
+"tipo": "acao",
+"cap": "DIA 2 · O MÓDULO PERDIDO",
+"plano": "A pesada porta estanque do alojamento desliza e tranca com um estrondo metálico; pelo visor redondo, a água escura sobe rápido engolindo os beliches. Selo na tela: HORA 25 · OXIGÊNIO: 71%.",
+"s": 164.08,
+"e": 167.48
+},
+{
+"tipo": "fala",
+"cap": "DIA 2 · O MÓDULO PERDIDO",
+"sp": "NARRADOR",
+"texto": "Primeiro módulo perdido. A base acabou de encolher, metade da ração ficou trancada lá dentro, e agora um segundo inimigo atravessa o aço: o frio.",
+"plano": "Antony e Bia em 3/4 sentados no chão do corredor com porta estanque, encostados na parede, mãos enfiadas nos bolsos enquanto névoa branca sai da boca deles.",
+"i": 24,
+"s": 167.48,
+"e": 175.1
+},
+{
+"tipo": "fala",
+"cap": "DIA 2 · O MÓDULO PERDIDO",
+"sp": "BIA",
+"texto": "Dois graus constantes lá fora. Sem o aquecedor principal, esse tubo de metal virou uma geladeira de açougue.",
+"plano": "Bia de perfil à direita no corredor com porta estanque, abraçando os próprios ombros enquanto olha de lado para o termômetro na parede.",
+"i": 25,
+"s": 175.1,
+"e": 181.16
+},
+{
+"tipo": "fala",
+"cap": "DIA 2 · O MÓDULO PERDIDO",
+"sp": "ANTONY",
+"texto": "Pelo menos a gente economiza no ar-condicionado. E eu nem terminei de pagar a faculdade ainda.",
+"plano": "Antony em 3/4 à esquerda no corredor com porta estanque, dando um sorriso cansado enquanto esfrega a mão direita no braço para se aquecer.",
+"i": 26,
+"s": 181.16,
+"e": 186.42
+},
+{
+"tipo": "fala",
+"cap": "DIA 2 · O MÓDULO PERDIDO",
+"sp": "BIA",
+"texto": "Fica tranquilo. Se a gente congelar aqui, eu aviso o RH pra descontar só metade do seu estágio.",
+"plano": "Bia em 3/4 à direita, olhando de canto para Antony por um instante antes de um apito agudo ecoar pelo corredor.",
+"i": 27,
+"s": 186.42,
+"e": 191.9
+},
+{
+"tipo": "fala",
+"cap": "DIA 2 · O MÓDULO PERDIDO",
+"sp": "NARRADOR",
+"texto": "O respiro acaba na hora. Um alarme grave vem do depósito com contêineres. O mostrador de ar na parede começa a despencar.",
+"plano": "Detalhe do painel digital no corredor com porta estanque onde os números caem rápido piscando em amarelo. Selo na tela: HORA 28 · OXIGÊNIO: 64%.",
+"i": 28,
+"s": 191.9,
+"e": 197.82
+},
+{
+"tipo": "fala",
+"cap": "DIA 2 · O MÓDULO PERDIDO",
+"sp": "COMANDANTE",
+"texto": "Antony, o gerador de eletrólise no depósito falhou. Sem ele, o oxigênio não se renova e o gás carbônico vai sufocar vocês antes da meia-noite.",
+"plano": "Plano fechado do intercomunicador na parede do corredor enquanto a luz âmbar pisca mais depressa.",
+"i": 29,
+"s": 197.82,
+"e": 208.78
+},
+{
+"tipo": "fala",
+"cap": "DIA 2 · O MÓDULO PERDIDO",
+"sp": "NARRADOR",
+"texto": "Pra quem fica preso no fundo do mar, o ar não vem de cilindro infinito. A base usa eletrólise: aplica eletricidade pra quebrar água do mar em oxigênio pra respirar e hidrogênio pra jogar fora.",
+"plano": "Depósito com contêineres metálicos empilhados; Antony de perfil à esquerda entra andando devagar, mão direita iluminando um tanque cheio de tubulações com a lanterna.",
+"i": 30,
+"s": 208.78,
+"e": 218.58
+},
+{
+"tipo": "fala",
+"cap": "DIA 2 · O MÓDULO PERDIDO",
+"sp": "ANTONY",
+"texto": "Achei o defeito! O disjuntor da eletrólise queimou e a válvula de hidrogênio tá vazando!",
+"plano": "Antony ajoelhado em 3/4 à esquerda junto à base do tanque no depósito com contêineres, mão direita apontando para uma fumaça fina que escapa de um cano.",
+"i": 31,
+"s": 218.58,
+"e": 223.96
+},
+{
+"tipo": "fala",
+"cap": "DIA 2 · O MÓDULO PERDIDO",
+"sp": "NARRADOR",
+"texto": "Se o hidrogênio acumular nesse depósito fechado, uma única faísca elétrica transforma a base inteira numa bomba.",
+"plano": "Bia de perfil à direita parada ao lado de um contêiner no depósito, mão esquerda apontando para uma caixa de fusíveis que solta um estalo azulado.",
+"i": 32,
+"s": 223.96,
+"e": 230.06
+},
+{
+"tipo": "fala",
+"cap": "DIA 2 · O MÓDULO PERDIDO",
+"sp": "BIA",
+"texto": "Fecha a válvula primeiro, Antony! Não encosta no disjuntor antes de cortar o gás!",
+"plano": "Bia em 3/4 à direita no depósito com contêineres, dando um passo cauteloso e parando atrás de Antony.",
+"i": 33,
+"s": 230.06,
+"e": 234.86
+},
+{
+"tipo": "fala",
+"cap": "DIA 2 · O MÓDULO PERDIDO",
+"sp": "ANTONY",
+"texto": "Tô tentando! Tá travada... espera, girou!",
+"plano": "Antony ajoelhado de perfil à esquerda no depósito com contêineres, mão direita girando com esforço uma válvula redonda até travar e o chiado parar.",
+"i": 34,
+"s": 234.86,
+"e": 237.48
+},
+{
+"tipo": "fala",
+"cap": "DIA 2 · O MÓDULO PERDIDO",
+"sp": "NARRADOR",
+"texto": "Você corta o vazamento no último segundo e liga a bateria reserva na eletrólise. O gerador volta a roncar fraco, mas a carga só sustenta metade da produção normal.",
+"plano": "Antony em 3/4 à esquerda levantando do chão no depósito com contêineres e apertando uma alavanca verde na parede; uma luz fraca acende no tanque. Selo na tela: HORA 29 · OXIGÊNIO: 61%.",
+"i": 35,
+"s": 237.48,
+"e": 246.06
+},
+{
+"tipo": "fala",
+"cap": "DIA 2 · O MÓDULO PERDIDO",
+"sp": "BIA",
+"texto": "Comandante, a bateria tá morrendo e a ração já era. Por que a gente não usa a cápsula de escape do seu setor?",
+"plano": "Bia de perfil à direita no depósito com contêineres, parada diante do intercomunicador na pilastra, mão direita apertando o botão de fala.",
+"i": 36,
+"s": 246.06,
+"e": 251.8
+},
+{
+"tipo": "fala",
+"cap": "DIA 2 · O MÓDULO PERDIDO",
+"sp": "COMANDANTE",
+"texto": "A cápsula travou no terremoto, Bia. Fiquem longe do meu setor e economizem ar. Isso é uma ordem.",
+"plano": "Plano fechado do intercomunicador no depósito com contêineres; no fundo desfocado, Bia em 3/4 à direita solta o botão devagar, desconfiada.",
+"i": 37,
+"s": 251.8,
+"e": 258.86
+},
+{
+"tipo": "fala",
+"cap": "DIA 2 · O MÓDULO PERDIDO",
+"sp": "NARRADOR",
+"texto": "O oxigênio continua caindo devagar, o frio morde até os ossos, e o Comandante proíbe qualquer pessoa de chegar perto da porta dele. O que ele tá escondendo no módulo de comando?",
+"plano": "Antony e Bia em 3/4 saindo do depósito com contêineres para o corredor escuro, luz âmbar de emergência refletindo no rosto tenso dos dois.",
+"i": 38,
+"s": 258.86,
+"e": 268.02
+},
+{
+"tipo": "fala",
+"cap": "DIA 3 · LUZES NO ABISMO",
+"sp": "NARRADOR",
+"texto": "Terceiro dia no fundo do mar. Mais de cinquenta horas sem sol, sem sinal da superfície e dividindo meia barra de ração gelada.",
+"plano": "Escada metálica vertical iluminada por luz fria; Antony de perfil à esquerda sobe os degraus devagar, mão direita segurando o corrimão de ferro. Selo na tela: HORA 52 · OXIGÊNIO: 42%.",
+"i": 39,
+"s": 268.02,
+"e": 274.94
+},
+{
+"tipo": "fala",
+"cap": "DIA 3 · LUZES NO ABISMO",
+"sp": "NARRADOR",
+"texto": "Abaixo de mil metros, nenhum raio de sol consegue atravessar a água. Você tá preso na escuridão total da zona abissal, onde o oceano inteiro parece o espaço sideral.",
+"plano": "Passarela metálica estreita diante de uma grande vigia circular escura; Bia em 3/4 à direita para junto ao guarda-corpo, mão esquerda apoiada no ferro.",
+"i": 40,
+"s": 274.94,
+"e": 283.0
+},
+{
+"tipo": "fala",
+"cap": "DIA 3 · LUZES NO ABISMO",
+"sp": "ANTONY",
+"texto": "Bia, por que você subiu até a passarela? Tá ainda mais gelado aqui em cima.",
+"plano": "Antony de perfil à esquerda terminando de subir a escada até a passarela, parando ao lado da irmã com a mão direita no guarda-corpo.",
+"i": 41,
+"s": 283.0,
+"e": 288.0
+},
+{
+"tipo": "fala",
+"cap": "DIA 3 · LUZES NO ABISMO",
+"sp": "BIA",
+"texto": "Eu desliguei o refletor externo pra poupar bateria. Fica quieto e olha lá fora.",
+"plano": "Bia em 3/4 à direita na passarela, mão direita apontando para o vidro redondo mergulhado em breu absoluto.",
+"i": 42,
+"s": 288.0,
+"e": 292.22
+},
+{
+"tipo": "acao",
+"cap": "DIA 3 · LUZES NO ABISMO",
+"plano": "Do lado de fora da vigia circular, dezenas de pontos azuis e verdes se acendem na escuridão total, deslizando devagar como estrelas vivas na água negra.",
+"s": 292.22,
+"e": 296.8
+},
+{
+"tipo": "fala",
+"cap": "DIA 3 · LUZES NO ABISMO",
+"sp": "NARRADOR",
+"texto": "Criaturas bioluminescentes. No fundo do mar, peixes-diabo e águas-vivas fabricam a própria luz por reação química pra atrair presas ou avisar quando existe perigo.",
+"plano": "Antony e Bia de perfil na passarela diante da vigia, rostos iluminados pelo brilho azulado que entra pelo vidro, mãos imóveis no guarda-corpo.",
+"i": 43,
+"s": 296.8,
+"e": 304.36
+},
+{
+"tipo": "fala",
+"cap": "DIA 3 · LUZES NO ABISMO",
+"sp": "ANTONY",
+"texto": "Tá, tenho que admitir... isso é bonito pra caramba. Até faz esquecer que a gente tá sem ar.",
+"plano": "Antony em 3/4 à esquerda na passarela, inclinando a cabeça de leve para acompanhar uma água-viva brilhante que passa pelo vidro.",
+"i": 44,
+"s": 304.36,
+"e": 310.02
+},
+{
+"tipo": "fala",
+"cap": "DIA 3 · LUZES NO ABISMO",
+"sp": "BIA",
+"texto": "Espera... tem alguma coisa errada. Elas não estão caçando.",
+"plano": "Bia de perfil à direita na passarela, aproximando a mão direita do vidro frio sem encostar, expressão ficando tensa.",
+"i": 45,
+"s": 310.02,
+"e": 312.86
+},
+{
+"tipo": "acao",
+"cap": "DIA 3 · LUZES NO ABISMO",
+"plano": "Todas as luzes azuis fora da vigia piscam ao mesmo tempo e disparam todas juntas para cima, deixando a janela novamente num breu total.",
+"s": 312.86,
+"e": 315.04
+},
+{
+"tipo": "fala",
+"cap": "DIA 3 · LUZES NO ABISMO",
+"sp": "BIA",
+"texto": "Em seis anos estudando o abismo, eu só vi cardume bioluminescente fugir desse jeito quando um predador gigante entra na área.",
+"plano": "Bia em 3/4 à direita na passarela, virando o corpo de lado para Antony, mão esquerda agarrada ao guarda-corpo.",
+"i": 46,
+"s": 315.04,
+"e": 322.34
+},
+{
+"tipo": "fala",
+"cap": "DIA 3 · LUZES NO ABISMO",
+"sp": "ANTONY",
+"texto": "Que predador vive nessa pressão? Espera... a gente tem dois trajes de mergulho lá embaixo. Se a base afundar de vez, não dá pra tentar subir?",
+"plano": "Antony de perfil à esquerda na passarela, mão direita apontando para a escada atrás dele.",
+"i": 47,
+"s": 322.34,
+"e": 330.62
+},
+{
+"tipo": "fala",
+"cap": "DIA 3 · LUZES NO ABISMO",
+"sp": "NARRADOR",
+"texto": "Nem pense nisso. Além das trezentas atmosferas esmagarem um corpo humano em milissegundos, existe outra regra fatal do mar profundo: a descompressão.",
+"plano": "Sala de controle; Antony e Bia em 3/4 descem e param diante do painel principal enquanto um gráfico 2D mostra a curva de pressão subindo. Selo na tela: HORA 56 · OXIGÊNIO: 35%.",
+"i": 48,
+"s": 330.62,
+"e": 338.72
+},
+{
+"tipo": "fala",
+"cap": "DIA 3 · LUZES NO ABISMO",
+"sp": "BIA",
+"texto": "Mesmo se um traje suportasse esse peso, subir rápido faz o nitrogênio dissolvido no sangue virar bolha, igual abrir refrigerante chacoalhado. Você morre de embolia antes de ver o sol.",
+"plano": "Bia de perfil à direita na sala de controle, sentada na cadeira giratória, mão direita batendo de leve no braço da cadeira.",
+"i": 49,
+"s": 338.72,
+"e": 348.9
+},
+{
+"tipo": "fala",
+"cap": "DIA 3 · LUZES NO ABISMO",
+"sp": "ANTONY",
+"texto": "Então não dá pra nadar, não tem cabo, a eletrólise tá capenga e a gente tá congelando. Que fase boa pra ser estagiário.",
+"plano": "Antony em 3/4 à esquerda na sala de controle, apoiando a mão esquerda sobre o console escuro.",
+"i": 50,
+"s": 348.9,
+"e": 355.82
+},
+{
+"tipo": "acao",
+"cap": "DIA 3 · LUZES NO ABISMO",
+"plano": "Um bip lento e grave ecoa do sonar na sala de controle; na tela verde 2D, uma mancha escura imensa surge contornando o desenho da estação.",
+"s": 355.82,
+"e": 358.86
+},
+{
+"tipo": "fala",
+"cap": "DIA 3 · LUZES NO ABISMO",
+"sp": "NARRADOR",
+"texto": "O sonar passivo acorda sozinho. No monitor, uma silhueta maior que o depósito de contêineres tá dando voltas bem ao redor do casco.",
+"plano": "Detalhe da tela do sonar na sala de controle mostrando a mancha gigante se movendo devagar em volta do ponto central da estação. Selo na tela: HORA 58 · OXIGÊNIO: 31%.",
+"i": 51,
+"s": 358.86,
+"e": 366.26
+},
+{
+"tipo": "fala",
+"cap": "DIA 3 · LUZES NO ABISMO",
+"sp": "BIA",
+"texto": "Isso não é deslizamento de rocha, Antony. Tá nadando contra a correnteza... e tá chegando perto da base.",
+"plano": "Bia em 3/4 à direita na sala de controle, levantando da cadeira e apontando com a mão direita para o contorno enorme no monitor.",
+"i": 52,
+"s": 366.26,
+"e": 371.68
+},
+{
+"tipo": "fala",
+"cap": "DIA 3 · LUZES NO ABISMO",
+"sp": "ANTONY",
+"texto": "Será que ele tá sentindo o calor do gerador ou o barulho das nossas baterias?",
+"plano": "Antony de perfil à esquerda na sala de controle, mão direita segurando a lanterna apagada enquanto observa o monitor piscar.",
+"i": 53,
+"s": 371.68,
+"e": 375.72
+},
+{
+"tipo": "fala",
+"cap": "DIA 3 · LUZES NO ABISMO",
+"sp": "NARRADOR",
+"texto": "As criaturas bioluminescentes sumiram, o sonar marcou algo colossal rondando o metal, e a noite mais longa da base acabou de começar. O que tá cercando você lá fora?",
+"plano": "Plano médio de Antony e Bia em 3/4 na sala de controle sob luz âmbar de emergência enquanto o bip do sonar acelera devagar.",
+"i": 54,
+"s": 375.72,
+"e": 384.04
+},
+{
+"tipo": "fala",
+"cap": "DIA 4 · O QUE BATE NO CASCO",
+"sp": "NARRADOR",
+"texto": "Quarta noite. Setenta e oito horas preso no fundo do oceano. O oxigênio cai pra dezesseis por cento, sua cabeça lateja por causa do gás carbônico e cada puxada de ar parece curta demais.",
+"plano": "Corredor com porta estanque sob luz âmbar de emergência fraca; Antony em 3/4 à esquerda caminha devagar, mão direita deslizando pela parede gelada. Selo na tela: HORA 78 · OXIGÊNIO: 16%.",
+"i": 55,
+"s": 384.04,
+"e": 393.66
+},
+{
+"tipo": "fala",
+"cap": "DIA 4 · O QUE BATE NO CASCO",
+"sp": "NARRADOR",
+"texto": "Agora você chegou exatamente no momento em que essa história começou.",
+"plano": "Bia de perfil à direita no corredor com porta estanque, parada alguns passos atrás de Antony, mão esquerda segurando uma chave inglesa pesada.",
+"i": 56,
+"s": 393.66,
+"e": 396.7
+},
+{
+"tipo": "acao",
+"cap": "DIA 4 · O QUE BATE NO CASCO",
+"plano": "Três pancadas metálicas lentas e gigantescas sacodem o corredor — bum, bum, bum — fazendo poeira cair do teto e a luz âmbar de emergência falhar.",
+"s": 396.7,
+"e": 399.84
+},
+{
+"tipo": "fala",
+"cap": "DIA 4 · O QUE BATE NO CASCO",
+"sp": "ANTONY",
+"texto": "De novo! Três batidas... pausa... mais três!",
+"plano": "Antony de perfil à esquerda no corredor com porta estanque, ajoelhando num joelho só com a mão direita apoiada no chão vibrante.",
+"i": 57,
+"s": 399.84,
+"e": 402.94
+},
+{
+"tipo": "fala",
+"cap": "DIA 4 · O QUE BATE NO CASCO",
+"sp": "BIA",
+"texto": "Bicho nenhum bate em ritmo regular, Antony! Isso tá testando onde o casco tá mais fraco!",
+"plano": "Bia em 3/4 à direita no corredor com porta estanque, parada ao lado da porta do depósito com contêineres, mão direita apoiada no batente.",
+"i": 58,
+"s": 402.94,
+"e": 407.54
+},
+{
+"tipo": "acao",
+"cap": "DIA 4 · O QUE BATE NO CASCO",
+"plano": "Um rangido ensurdecedor rasga o aço do depósito com contêineres; o alarme dispara e a porta estanque do depósito despenca travando sozinha enquanto água escura jorra pela fresta inferior antes de selar. Selo na tela: HORA 79 · OXIGÊNIO: 14%.",
+"s": 407.54,
+"e": 410.74
+},
+{
+"tipo": "fala",
+"cap": "DIA 4 · O QUE BATE NO CASCO",
+"sp": "NARRADOR",
+"texto": "O depósito foi embora. E junto com ele afundou o único gerador de eletrólise que ainda funcionava. A partir de agora, você só tem o ar que sobrou dentro desses corredores.",
+"plano": "Antony de perfil à esquerda levantando do chão no corredor com porta estanque, mão esquerda apontando para a luz âmbar de emergência de módulo inundado ao lado da porta travada.",
+"i": 59,
+"s": 410.74,
+"e": 419.56
+},
+{
+"tipo": "fala",
+"cap": "DIA 4 · O QUE BATE NO CASCO",
+"sp": "ANTONY",
+"texto": "Bia, sem eletrólise o nosso relógio acabou. A gente tem poucas horas antes do ar zerar de vez!",
+"plano": "Antony em 3/4 à esquerda no corredor com porta estanque, respirando rápido com a mão direita apoiada no peito.",
+"i": 60,
+"s": 419.56,
+"e": 425.44
+},
+{
+"tipo": "fala",
+"cap": "DIA 4 · O QUE BATE NO CASCO",
+"sp": "COMANDANTE",
+"texto": "Antony! Bia! Desliguem todas as luzes agora! Não vão até a eclusa e não olhem pela vigia! Isso é uma ordem!",
+"plano": "Plano fechado do intercomunicador na parede do corredor, vibrando com a voz grave que falha num pequeno chiado metálico no meio da última frase.",
+"i": 61,
+"s": 425.44,
+"e": 433.38
+},
+{
+"tipo": "fala",
+"cap": "DIA 4 · O QUE BATE NO CASCO",
+"sp": "BIA",
+"texto": "Espera aí. Fica parado. Você ouviu aquele estalo na voz dele?",
+"plano": "Bia de perfil à direita no corredor com porta estanque, parada imóvel olhando de lado para o alto-falante, mão esquerda abaixada.",
+"i": 62,
+"s": 433.38,
+"e": 436.94
+},
+{
+"tipo": "fala",
+"cap": "DIA 4 · O QUE BATE NO CASCO",
+"sp": "ANTONY",
+"texto": "Ouvi. Pareceu um áudio cortado pulando... mas como, se ele acabou de responder o que a gente falou?",
+"plano": "Antony em 3/4 à esquerda no corredor com porta estanque, andando até o pequeno painel de suporte de vida na parede e apertando um botão com a mão direita.",
+"i": 63,
+"s": 436.94,
+"e": 443.2
+},
+{
+"tipo": "fala",
+"cap": "DIA 4 · O QUE BATE NO CASCO",
+"sp": "NARRADOR",
+"texto": "Você abre o monitor de consumo de oxigênio pra calcular quantas horas ainda restam. E vê um detalhe que gela o seu sangue mais do que o fundo do mar.",
+"plano": "Detalhe da tela pequena na parede do corredor mostrando duas barras verdes acesas no setor central e uma barra totalmente zerada no setor do Comandante. Selo na tela: HORA 80 · OXIGÊNIO: 13%.",
+"i": 64,
+"s": 443.2,
+"e": 450.64
+},
+{
+"tipo": "fala",
+"cap": "DIA 4 · O QUE BATE NO CASCO",
+"sp": "ANTONY",
+"texto": "Bia... olha esse gráfico. O sistema tá medindo consumo de oxigênio de só duas pessoas na estação inteira.",
+"plano": "Antony de perfil à esquerda diante do painel no corredor, mão direita parada sobre o botão iluminado.",
+"i": 65,
+"s": 450.64,
+"e": 457.06
+},
+{
+"tipo": "fala",
+"cap": "DIA 4 · O QUE BATE NO CASCO",
+"sp": "BIA",
+"texto": "Como assim duas pessoas? Se o Comandante tá trancado lá dentro, o módulo dele tinha que estar gastando ar!",
+"plano": "Bia em 3/4 à direita se aproximando do painel no corredor, inclinando o rosto de perfil para ler a tela pequena.",
+"i": 66,
+"s": 457.06,
+"e": 462.66
+},
+{
+"tipo": "fala",
+"cap": "DIA 4 · O QUE BATE NO CASCO",
+"sp": "NARRADOR",
+"texto": "O consumo do módulo de comando tá zerado desde o primeiro dia. Mas a voz do Comandante acabou de gritar no intercomunicador mandando você ficar longe da eclusa. Quem tá mentindo aqui dentro?",
+"plano": "Antony em 3/4 à esquerda virando o corpo na direção da escada que desce para o andar inferior, mão direita firme na lanterna.",
+"i": 67,
+"s": 462.66,
+"e": 472.62
+},
+{
+"tipo": "fala",
+"cap": "DIA 5 · DO OUTRO LADO DA ECLUSA",
+"sp": "NARRADOR",
+"texto": "Noventa e seis horas no fundo do oceano. O oxigênio chega a sete por cento. Sua visão já escurece nas bordas e as pernas pesam como chumbo, mas você precisa saber a verdade antes de apagar.",
+"plano": "Escada metálica descendo para o piso inferior; Antony de perfil à esquerda desce os últimos degraus devagar, mão direita agarrada ao corrimão enquanto Bia desce logo atrás em 3/4. Selo na tela: HORA 96 · OXIGÊNIO: 7%.",
+"i": 68,
+"s": 472.62,
+"e": 482.14
+},
+{
+"tipo": "fala",
+"cap": "DIA 5 · DO OUTRO LADO DA ECLUSA",
+"sp": "NARRADOR",
+"texto": "Você desobedece o Comandante e entra na eclusa, o último compartimento blindado entre você e o abismo a três mil metros de profundidade.",
+"plano": "Eclusa circular estreita cheia de canos pingando água gelada; Antony em 3/4 à esquerda para diante do terminal de diagnóstico ao lado da grande porta redonda com vigia de vidro grosso.",
+"i": 69,
+"s": 482.14,
+"e": 489.34
+},
+{
+"tipo": "fala",
+"cap": "DIA 5 · DO OUTRO LADO DA ECLUSA",
+"sp": "ANTONY",
+"texto": "O terminal da eclusa tem acesso direto à caixa-preta do módulo de comando. Se tiver sinal vital lá dentro, vai aparecer agora.",
+"plano": "Antony de perfil à esquerda na eclusa, mão direita apertando três teclas no painel iluminado de azul.",
+"i": 70,
+"s": 489.34,
+"e": 495.96
+},
+{
+"tipo": "acao",
+"cap": "DIA 5 · DO OUTRO LADO DA ECLUSA",
+"plano": "A tela 2D do terminal na eclusa mostra o mapa da estação com o módulo de comando totalmente âmbar e o aviso piscando: INUNDADO HÁ 96 HORAS — PRESSÃO 300 ATM — SINAIS VITAIS: ZERO.",
+"s": 495.96,
+"e": 498.34
+},
+{
+"tipo": "fala",
+"cap": "DIA 5 · DO OUTRO LADO DA ECLUSA",
+"sp": "BIA",
+"texto": "Inundado na hora zero... Antony, a comporta dele não travou pra proteger ninguém. O módulo rompeu no primeiro segundo do terremoto.",
+"plano": "Bia em 3/4 à direita na eclusa, mão esquerda subindo devagar até cobrir a boca enquanto olha de lado para a tela.",
+"i": 71,
+"s": 498.34,
+"e": 505.96
+},
+{
+"tipo": "fala",
+"cap": "DIA 5 · DO OUTRO LADO DA ECLUSA",
+"sp": "ANTONY",
+"texto": "Então o Comandante morreu antes mesmo do rádio cair. Mas se não era ele naquela linha...",
+"plano": "Antony de perfil à esquerda na eclusa, mão direita largando o painel e caindo devagar ao lado do corpo.",
+"i": 72,
+"s": 505.96,
+"e": 510.76
+},
+{
+"tipo": "fala",
+"cap": "DIA 5 · DO OUTRO LADO DA ECLUSA",
+"sp": "COMANDANTE",
+"texto": "Atenção, sala de controle. Aqui é o Comandante. Ninguém sai agora, Antony. Fiquem longe da eclusa. É uma ordem.",
+"plano": "Plano fechado do intercomunicador na parede da eclusa; a voz grave emenda frases antigas com uma distorção metálica arrepiante antes de morrer num estalo seco.",
+"i": 73,
+"s": 510.76,
+"e": 518.98
+},
+{
+"tipo": "fala",
+"cap": "DIA 5 · DO OUTRO LADO DA ECLUSA",
+"sp": "NARRADOR",
+"texto": "O intercomunicador se cala de vez. E no mesmo instante, o aço atrás de você range como se alguma coisa gigantesca tivesse encostado direto na porta da eclusa.",
+"plano": "Antony e Bia em 3/4 na eclusa, virando o rosto de perfil para a grande porta circular de metal enquanto um alarme externo acende uma luz âmbar de emergência lá fora. Selo na tela: HORA 97 · OXIGÊNIO: 5%.",
+"i": 74,
+"s": 518.98,
+"e": 526.68
+},
+{
+"tipo": "acao",
+"cap": "DIA 5 · DO OUTRO LADO DA ECLUSA",
+"plano": "Pela vigia redonda da eclusa, o flash âmbar ilumina por um instante uma sombra colossal com fileiras de pontos azuis bioluminescentes deslizando rente ao vidro na escuridão total.",
+"s": 526.68,
+"e": 529.94
+},
+{
+"tipo": "fala",
+"cap": "DIA 5 · DO OUTRO LADO DA ECLUSA",
+"sp": "BIA",
+"texto": "Antony... para de olhar a janela. Olha pro volante da porta!",
+"plano": "Bia de perfil à direita na eclusa, recuando um passo e apontando com a mão direita trêmula para o centro da porta circular.",
+"i": 75,
+"s": 529.94,
+"e": 533.02
+},
+{
+"tipo": "acao",
+"cap": "DIA 5 · DO OUTRO LADO DA ECLUSA",
+"plano": "Plano fechado do pesado volante de metal no centro da porta da eclusa; com um rangido lento de ferro contra ferro, ele começa a girar sozinho, sendo destravado pelo lado de fora.",
+"s": 533.02,
+"e": 536.26
+},
+{
+"tipo": "fala",
+"cap": "DIA 5 · DO OUTRO LADO DA ECLUSA",
+"sp": "NARRADOR",
+"texto": "Se o Comandante morreu na hora zero, quem usou a voz dele pra manter você longe daqui por quatro dias... e o que tá abrindo a eclusa pelo lado de fora a três mil metros de profundidade?",
+"plano": "Antony em 3/4 à esquerda na eclusa, parado imóvel diante do volante girando enquanto a luz âmbar de emergência pisca no rosto dele. Selo na tela: HORA 97 · OXIGÊNIO: 5%.",
+"i": 76,
+"s": 536.26,
+"e": 545.62
+},
+{
+"tipo": "fala",
+"cap": "DIA 5 · DO OUTRO LADO DA ECLUSA",
+"sp": "NARRADOR",
+"texto": "Já se inscreve e ativa o sino pro episódio dois — você acha que essa porta aguenta?",
+"plano": "Plano fechado da trava metálica da eclusa deslizando quase até o fim enquanto a tela corta subitamente para o preto.",
+"i": 77,
+"s": 545.62,
+"e": 549.56
+}
+]
