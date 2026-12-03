@@ -338,7 +338,7 @@ function props(i, a, r, t, u) {
   radio.userData.talking = PLANOS[i].sp === 'LUNA' || i === 22 || i === 78;
   radioLed.color.set(radio.userData.talking && Math.sin(t * 16) > -.2 ? '#e6ba75' : '#70d7c9');
 }
-const ray = new THREE.Raycaster();
+const ray = new THREE.Raycaster(); ray.camera = new THREE.PerspectiveCamera();
 const provaCamera = new THREE.PerspectiveCamera();
 const mundo = new THREE.Vector3(), frenteLocal = V(0, 0, 1);
 function ossos(ator) {

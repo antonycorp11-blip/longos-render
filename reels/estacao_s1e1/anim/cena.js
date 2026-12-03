@@ -222,7 +222,7 @@ function encenar(i, u, dur, t, c) {
 }
 
 // A posição vem dos ossos após actorState; projeção e raycast validam cada tentativa.
-const ray = new THREE.Raycaster();
+const ray = new THREE.Raycaster(); ray.camera = new THREE.PerspectiveCamera();
 function primeiroObstaculo(origem, destino, ambiente) {
   const dir = destino.clone().sub(origem), comprimento = dir.length();
   if (comprimento < .25) return null;

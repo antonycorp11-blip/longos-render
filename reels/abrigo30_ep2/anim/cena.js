@@ -69,7 +69,7 @@ function hold(name,kind,u=0){const a=actors[name],g=carried[kind];if(!a?.root.vi
   }
   if(kind==='leaf'&&u>.25)g.position.add(V(0,(u-.25)*1.4,0));
 }
-const ray=new THREE.Raycaster(),probe=new THREE.PerspectiveCamera(35,W/H,.025,400);
+const ray=new THREE.Raycaster(),probe=new THREE.PerspectiveCamera(35,W/H,.025,400);ray.camera=probe;
 const bone=(a,n)=>(a.vrm.humanoid.getNormalizedBoneNode(n)||a.hb).getWorldPosition(V(0,0,0));
 function limit(target,pos,set){if(!set)return pos;const v=pos.clone().sub(target),d=v.length();ray.set(target,v.normalize());ray.far=d;
   const hit=ray.intersectObject(set.grupo,true).find(h=>h.distance>.25&&h.object.visible&&!h.object.material?.transparent);
@@ -113,7 +113,7 @@ function position(i,p,u,key,set){for(const a of Object.values(actors))a.root.vis
   const lower=isPaint(i);bia1(!lower);const names=lower?['bia','luna']:['antony','bia'];
   let who=p.sp==='ANTONY'?'antony':p.sp==='BIA'||p.sp==='BIA1'?'bia':p.sp==='LUNA'?'luna':null;
   if(!who)who=/Luna/i.test(p.plano)&&lower?'luna':/Bia/i.test(p.plano)?'bia':names[0];if(!names.includes(who))who=names[0];
-  const duo=two.has(i),other=names.find(n=>n!==who),x0=lower?0:set.opcoes.x;
+  const duo=two.has(i),other=names.find(n=>n!==who),x0=lower||!set?0:set.opcoes.x;
   let z=lower?.55:.6;
   let x=x0+(duo?-.9:0),pose=motion[i]?.[0]===who?motion[i][1]:p.sp===who.toUpperCase()||who==='bia'&&p.sp==='BIA1'?'talking':'idle';
   if(pose==='walking'){const start=x0-2.5,dist=x-start,elapsed=Math.min(u*(p.e-p.s),dist/Math.max(.1,speeds[who].walking));x=start+elapsed*speeds[who].walking;if(elapsed>=dist/Math.max(.1,speeds[who].walking)-.01)pose='idle';}

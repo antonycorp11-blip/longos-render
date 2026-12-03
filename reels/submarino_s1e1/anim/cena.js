@@ -94,7 +94,7 @@ function lightMode(i){if(i>=3&&i<=11)return 'normal';if(i===12)return 'apagao';i
 const objects=new Set([0,4,8,12,14,17,24,25,28,33,34,48,52,58,59,65,68,71,74,81,84,86,88,90]);
 function bone(a,n,fallback){a.root.updateMatrixWorld(true);return a.vrm.humanoid.getNormalizedBoneNode(n)?.getWorldPosition(V(0,0,0))||a.root.position.clone().add(V(0,fallback,0));}
 function front(a){return V(0,0,1).applyQuaternion(a.root.quaternion).setY(0).normalize();}
-const ray=new THREE.Raycaster();
+const ray=new THREE.Raycaster();ray.camera=new THREE.PerspectiveCamera();
 function geometry(set){const arr=[];set.grupo.traverse(o=>{if(o.isMesh&&o.visible&&!o.material?.transparent&&o.geometry?.type!=='PlaneGeometry'&&o.geometry?.type!=='CircleGeometry')arr.push(o);});return arr;}
 function collision(from,to,geo,near=.08){const d=to.clone().sub(from),len=d.length();ray.set(from,d.normalize());ray.near=near;ray.far=len-.1;return ray.intersectObjects(geo,false)[0];}
 function beforeWall(look,pos,geo){const hit=collision(look,pos,geo,.18);if(hit){const dir=pos.clone().sub(look).normalize();pos.copy(look).addScaledVector(dir,Math.max(.57,hit.distance-.2));}return pos;}
