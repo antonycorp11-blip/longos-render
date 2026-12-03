@@ -1,0 +1,1066 @@
+[
+{
+"tipo": "acao",
+"cap": "DIA 24 · DOIS BOTÕES",
+"plano": "sala de controle do Andar 1 em luz âmbar de emergência; alarme baixo; painel metálico com dois botões brilhando: \"AR\" e \"DESPERTAR\"",
+"s": 0.0,
+"e": 1.5
+},
+{
+"tipo": "fala",
+"cap": "DIA 24 · DOIS BOTÕES",
+"sp": "NARRADOR",
+"texto": "Se você apertar o botão da esquerda, a sua irmã morre. Se apertar o da direita, morrem trezentos inocentes. Qual você escolhe?",
+"plano": "close lateral da mão de Antony parada no ar sobre o painel metálico",
+"i": 0,
+"s": 1.5,
+"e": 8.12
+},
+{
+"tipo": "fala",
+"cap": "DIA 24 · DOIS BOTÕES",
+"sp": "BIA",
+"texto": "Antony... tá ficando escuro aqui embaixo... o ar acabou...",
+"plano": "close lateral do interfone na parede piscando em amarelo; som de tosse abafada",
+"i": 1,
+"s": 8.12,
+"e": 11.34
+},
+{
+"tipo": "fala",
+"cap": "DIA 24 · DOIS BOTÕES",
+"sp": "BIA1",
+"texto": "Dez minutos pro oxigênio zerar lá embaixo. Ou eles, ou os originais nas cápsulas.",
+"plano": "médio 3/4 de Bia do Turno 1 parada ao lado de Antony, cabelos grisalhos presos, macacão gasto com símbolo \"T1\"",
+"i": 2,
+"s": 11.34,
+"e": 16.4
+},
+{
+"tipo": "fala",
+"cap": "DIA 24 · DOIS BOTÕES",
+"sp": "NARRADOR",
+"texto": "Três dias atrás, você só queria saber por que a comida parou. Agora, a vida de seiscentas pessoas tá na sua mão. Como você chegou até aqui?",
+"plano": "close 3/4 de Antony olhando para o painel âmbar, respiração pesada",
+"i": 3,
+"s": 16.4,
+"e": 23.3
+},
+{
+"tipo": "acao",
+"cap": "DIA 24 · DOIS BOTÕES",
+"plano": "corte seco para preto; letreiro \"TRÊS DIAS ANTES\"",
+"s": 23.3,
+"e": 24.9
+},
+{
+"tipo": "fala",
+"cap": "DIA 21 · A OUTRA BIA",
+"sp": "NARRADOR",
+"texto": "Dia vinte e um. Andar um. A névoa fria se espalha pelo corredor branco cheio de cápsulas de vidro.",
+"plano": "plano geral de perfil: corredor de alta tecnologia com luzes azuis e névoa baixa; Antony parado diante da cápsula aberta do Turno 1",
+"i": 4,
+"s": 24.9,
+"e": 30.06
+},
+{
+"tipo": "fala",
+"cap": "DIA 21 · A OUTRA BIA",
+"sp": "NARRADOR",
+"texto": "A mulher que sentou lá dentro tem o rosto da sua irmã. Só que quarenta anos mais velha.",
+"plano": "médio 3/4 de Bia do Turno 1 sentada na borda da cápsula, cabelos grisalhos, olhando para Antony",
+"i": 5,
+"s": 30.06,
+"e": 35.1
+},
+{
+"tipo": "fala",
+"cap": "DIA 21 · A OUTRA BIA",
+"sp": "ANTONY",
+"texto": "Bia...? Como assim? A Bia tá lá embaixo, no andar dezessete...",
+"plano": "contraplano 3/4 de Antony dando um passo para trás",
+"i": 6,
+"s": 35.1,
+"e": 38.2
+},
+{
+"tipo": "acao",
+"cap": "DIA 21 · A OUTRA BIA",
+"plano": "Bia do Turno 1 desce devagar da cápsula, ajoelha de perfil e pega no chão o tomate pequeno que rolou do bolso de Antony",
+"s": 38.2,
+"e": 41.16
+},
+{
+"tipo": "fala",
+"cap": "DIA 21 · A OUTRA BIA",
+"sp": "BIA1",
+"texto": "Tomate de estufa. E ainda tá murcho. Vocês ainda dão nome pras plantas lá embaixo?",
+"plano": "close lateral da mão dela segurando o tomate; ela ergue o rosto em 3/4 com um sorriso cansado",
+"i": 7,
+"s": 41.16,
+"e": 46.38
+},
+{
+"tipo": "fala",
+"cap": "DIA 21 · A OUTRA BIA",
+"sp": "ANTONY",
+"texto": "O nome dele é Jorge. Mas... quem é você?",
+"plano": "close 3/4 de Antony, tenso",
+"i": 8,
+"s": 46.38,
+"e": 48.92
+},
+{
+"tipo": "fala",
+"cap": "DIA 21 · A OUTRA BIA",
+"sp": "BIA1",
+"texto": "Eu sou a Bia do Turno um. Acordei faz quarenta anos pra cuidar desse andar. Quando a energia caiu na semana passada, entrei na cápsula médica pra aguentar até alguém subir.",
+"plano": "Bia do Turno 1 levanta, anda de perfil pelo corredor das cápsulas e para diante de um vidro embaçado",
+"i": 9,
+"s": 48.92,
+"e": 58.78
+},
+{
+"tipo": "fala",
+"cap": "DIA 21 · A OUTRA BIA",
+"sp": "NARRADOR",
+"texto": "Ela limpa o vidro com a manga. Do outro lado, dormindo em paz, um rosto igual ao seu.",
+"plano": "close lateral: a mão dela limpa o vidro; a plaquinha \"ANTONY — TURNO 2\" brilha em azul",
+"i": 10,
+"s": 58.78,
+"e": 63.24
+},
+{
+"tipo": "fala",
+"cap": "DIA 21 · A OUTRA BIA",
+"sp": "BIA1",
+"texto": "Aquele ali é o original. E você, a sua irmã, o abrigo inteiro lá embaixo... são cópias. Criadas pra manter as máquinas rodando enquanto o Turno dois dorme.",
+"plano": "médio 3/4 dos dois lado a lado diante da cápsula",
+"i": 11,
+"s": 63.24,
+"e": 72.42
+},
+{
+"tipo": "fala",
+"cap": "DIA 21 · A OUTRA BIA",
+"sp": "ANTONY",
+"texto": "Cópias? A gente tem memória, tem família, tem nome...",
+"plano": "close 3/4 de Antony apoiando uma mão no vidro",
+"i": 12,
+"s": 72.42,
+"e": 76.08
+},
+{
+"tipo": "fala",
+"cap": "DIA 21 · A OUTRA BIA",
+"sp": "NARRADOR",
+"texto": "E a pergunta que você não teve coragem de fazer em voz alta já gritava na sua cabeça. Se vocês existem só pra trabalhar... o que fazem com as cópias quando os originais acordam?",
+"plano": "close 3/4 de Antony refletido no vidro sobre o rosto adormecido",
+"i": 13,
+"s": 76.08,
+"e": 84.38
+},
+{
+"tipo": "acao",
+"cap": "DIA 21 · A OUTRA BIA",
+"plano": "selo na tela \"DIA 21 · OXIGÊNIO: 72% · RAÇÃO: ZERO\"",
+"s": 84.38,
+"e": 85.92
+},
+{
+"tipo": "fala",
+"cap": "DIA 21 · AR ROUBADO",
+"sp": "NARRADOR",
+"texto": "Enquanto isso, trinta andares abaixo, o abrigo inteiro ouvia a porta de ferro fechar atrás de você.",
+"plano": "plataforma do poço no Andar 30; Bia parada de perfil olhando para cima; Luna para ao lado dela",
+"i": 14,
+"s": 85.92,
+"e": 90.64
+},
+{
+"tipo": "fala",
+"cap": "DIA 21 · AR ROUBADO",
+"sp": "CONSELHO",
+"texto": "Atenção, Abrigo 30! A Subida foi concluída com sucesso! Voltem aos seus postos e lembrem da regra número um!",
+"plano": "alto-falante enferrujado pisca; a vinheta alegre toca de novo",
+"i": 15,
+"s": 90.36,
+"e": 97.48
+},
+{
+"tipo": "fala",
+"cap": "DIA 21 · AR ROUBADO",
+"sp": "LUNA",
+"texto": "Embaixo é seguro.",
+"plano": "médio 3/4 de Luna olhando para Bia",
+"i": 16,
+"s": 97.3,
+"e": 100.58
+},
+{
+"tipo": "fala",
+"cap": "DIA 21 · AR ROUBADO",
+"sp": "BIA",
+"texto": "Hoje não. Nem inventa.",
+"plano": "close 3/4 de Bia segurando o corrimão, sem tirar os olhos do poço",
+"i": 17,
+"s": 100.58,
+"e": 102.32
+},
+{
+"tipo": "fala",
+"cap": "DIA 21 · AR ROUBADO",
+"sp": "NARRADOR",
+"texto": "Sem comida e sem o irmão, a Bia subiu pro único lugar onde ainda sabia o que fazer. A estufa do andar dezessete.",
+"plano": "porta da estufa abre; Bia e Luna entram de perfil sob as luzes roxas",
+"i": 18,
+"s": 102.32,
+"e": 108.24
+},
+{
+"tipo": "fala",
+"cap": "DIA 21 · AR ROUBADO",
+"sp": "BIA",
+"texto": "Olha o Jorge. De manhã ele tava só murcho. Agora parece que queimou.",
+"plano": "Bia ajoelhada de perfil diante do pé de tomate; Luna parada atrás observando",
+"i": 19,
+"s": 108.24,
+"e": 111.46
+},
+{
+"tipo": "acao",
+"cap": "DIA 21 · AR ROUBADO",
+"plano": "um chiado forte vem do teto; poeira sobe em direção à grade de ventilação ao lado do cano marcado \"T1\"",
+"s": 111.46,
+"e": 114.56
+},
+{
+"tipo": "fala",
+"cap": "DIA 21 · AR ROUBADO",
+"sp": "NARRADOR",
+"texto": "Não era calor. Era sucção. A Bia arrancou uma folha seca e soltou no ar.",
+"plano": "close lateral: a mão de Bia solta a folha; a folha sobe direto e gruda na grade do teto",
+"i": 20,
+"s": 114.56,
+"e": 118.98
+},
+{
+"tipo": "fala",
+"cap": "DIA 21 · AR ROUBADO",
+"sp": "BIA",
+"texto": "O cano não tá levando só a nossa água. Tão puxando o ar da estufa pra cima.",
+"plano": "médio 3/4 de Bia apontando para a grade no teto",
+"i": 21,
+"s": 118.98,
+"e": 123.16
+},
+{
+"tipo": "fala",
+"cap": "DIA 21 · AR ROUBADO",
+"sp": "LUNA",
+"texto": "Não é só da estufa. Olha o medidor de pressão na parede. O abrigo inteiro tá perdendo oxigênio.",
+"plano": "close lateral do medidor analógico na parede; o ponteiro desliza da faixa verde para a amarela",
+"i": 22,
+"s": 123.16,
+"e": 130.64
+},
+{
+"tipo": "fala",
+"cap": "DIA 21 · AR ROUBADO",
+"sp": "NARRADOR",
+"texto": "Primeiro parou a comida. Depois sumiu a água. Agora tava sumindo o ar. Quem lá no Andar 1 precisava de tanto oxigênio de repente?",
+"plano": "médio 3/4 de Bia e Luna olhando para o teto ao mesmo tempo",
+"i": 23,
+"s": 130.64,
+"e": 136.84
+},
+{
+"tipo": "acao",
+"cap": "DIA 21 · AR ROUBADO",
+"plano": "selo na tela \"DIA 21 · OXIGÊNIO: 67% · RAÇÃO: ZERO\"",
+"s": 136.84,
+"e": 138.18
+},
+{
+"tipo": "fala",
+"cap": "DIA 22 · A MÁQUINA QUE PAROU",
+"sp": "NARRADOR",
+"texto": "Dia vinte e dois. No Andar 1, as portas abrem sozinhas quando você chega perto. Nada de ferrugem. Nada de ficha de luz.",
+"plano": "corredor de estação de alta tecnologia; uma porta automática desliza com um chiado suave; Bia do Turno 1 e Antony passam de perfil",
+"i": 24,
+"s": 138.18,
+"e": 144.78
+},
+{
+"tipo": "fala",
+"cap": "DIA 22 · A MÁQUINA QUE PAROU",
+"sp": "NARRADOR",
+"texto": "Ela te levou até os alojamentos do Turno um. Dez camas. Nove vazias há muito tempo.",
+"plano": "alojamento metálico com beliches alinhados; fotos 2D desbotadas presas num painel; câmera acompanha os dois de perfil",
+"i": 25,
+"s": 144.78,
+"e": 149.18
+},
+{
+"tipo": "fala",
+"cap": "DIA 22 · A MÁQUINA QUE PAROU",
+"sp": "BIA1",
+"texto": "A gente acordou em dez, há quarenta anos. O tempo levou os outros nove. Só sobrou eu pra descer a caixa toda segunda às oito.",
+"plano": "Bia do Turno 1 para diante de uma porta automática que dá para a sala do sintetizador",
+"i": 26,
+"s": 149.18,
+"e": 156.5
+},
+{
+"tipo": "fala",
+"cap": "DIA 22 · A MÁQUINA QUE PAROU",
+"sp": "NARRADOR",
+"texto": "Na sala ao lado, bem em cima do poço, uma máquina gigante de aço com tubos queimados e tanques vazios.",
+"plano": "sala de máquinas de alta tecnologia: sintetizador de alimentos sobre a escotilha do poço; painéis piscam luzes laranja de erro",
+"i": 27,
+"s": 156.5,
+"e": 162.22
+},
+{
+"tipo": "fala",
+"cap": "DIA 22 · A MÁQUINA QUE PAROU",
+"sp": "BIA1",
+"texto": "Os filtros queimaram faz três semanas. Não tinha mais ingrediente, não tinha peça. Por isso a comida parou.",
+"plano": "médio 3/4 de Bia do Turno 1 apoiada no painel apagado da máquina",
+"i": 28,
+"s": 162.22,
+"e": 168.4
+},
+{
+"tipo": "fala",
+"cap": "DIA 22 · A MÁQUINA QUE PAROU",
+"sp": "ANTONY",
+"texto": "Então o bilhete no fundo da caixa... \"eu não consigo mais sozinho\"... era você?",
+"plano": "contraplano 3/4 de Antony olhando para ela",
+"i": 29,
+"s": 168.4,
+"e": 172.98
+},
+{
+"tipo": "fala",
+"cap": "DIA 22 · A MÁQUINA QUE PAROU",
+"sp": "BIA1",
+"texto": "Escrevi no masculino de propósito. Se o Conselho achasse a letra de uma mulher do Turno um, ia saber que eu tava viva e trancar o poço.",
+"plano": "close 3/4 de Bia do Turno 1; inserto 2D rápido do bilhete antigo",
+"i": 30,
+"s": 172.98,
+"e": 180.28
+},
+{
+"tipo": "fala",
+"cap": "DIA 22 · A MÁQUINA QUE PAROU",
+"sp": "ANTONY",
+"texto": "E a bota T um no depósito?",
+"plano": "close 3/4 de Antony apontando para a bota dela",
+"i": 31,
+"s": 180.28,
+"e": 182.34
+},
+{
+"tipo": "fala",
+"cap": "DIA 22 · A MÁQUINA QUE PAROU",
+"sp": "BIA1",
+"texto": "Desci de noite pra pegar semente e fusível. Mas quando voltei, a máquina não ligou mais.",
+"plano": "close lateral da bota gasta dela com o símbolo \"T1\" gravado na sola",
+"i": 32,
+"s": 182.34,
+"e": 187.0
+},
+{
+"tipo": "acao",
+"cap": "DIA 22 · A MÁQUINA QUE PAROU",
+"plano": "Antony anda de perfil de volta ao alojamento e para diante de um armário entreaberto; dentro, um macacão cinza de graxa pendurado",
+"s": 187.0,
+"e": 189.48
+},
+{
+"tipo": "fala",
+"cap": "DIA 22 · A MÁQUINA QUE PAROU",
+"sp": "ANTONY",
+"texto": "Espera. Se você tava sozinha aqui em cima... por que tem um macacão do Andar 30 no seu armário? Com o meu nome costurado?",
+"plano": "close lateral da etiqueta no macacão: \"ANTONY · ANO 39\"; a mão de Antony pega o tecido",
+"i": 33,
+"s": 189.48,
+"e": 196.4
+},
+{
+"tipo": "acao",
+"cap": "DIA 22 · A MÁQUINA QUE PAROU",
+"plano": "selo na tela \"DIA 22 · OXIGÊNIO: 60% · RAÇÃO: ZERO\"",
+"s": 196.4,
+"e": 197.56
+},
+{
+"tipo": "fala",
+"cap": "DIA 22 · OITO BATIDAS DE RAIVA",
+"sp": "NARRADOR",
+"texto": "Lá embaixo, no refeitório, o ar pesado já fazia as pessoas falarem devagar.",
+"plano": "ilustração 2D do refeitório visto de cima: gente de branco, verde e graxa sentada com pratos de lata vazios, cabeças baixas",
+"i": 34,
+"s": 197.56,
+"e": 202.18
+},
+{
+"tipo": "fala",
+"cap": "DIA 22 · OITO BATIDAS DE RAIVA",
+"sp": "CONSELHO",
+"texto": "Bom dia, Abrigo 30! O ar abafado é só limpeza de filtro! Quem voltar pro quarto agora ganha quatro fichas extras de luz! Sorria, você está seguro!",
+"plano": "telão 2D na parede com o rosto da Conselheira Helena sorrindo; a vinheta toca fora do ritmo",
+"i": 35,
+"s": 202.18,
+"e": 212.32
+},
+{
+"tipo": "fala",
+"cap": "DIA 22 · OITO BATIDAS DE RAIVA",
+"sp": "BIA",
+"texto": "Fichas de luz. A gente sem ar e ela oferecendo lâmpada.",
+"plano": "Bia e Luna sentadas de perfil numa mesa no canto do refeitório; Bia bate o prato vazio na mesa",
+"i": 36,
+"s": 212.32,
+"e": 215.22
+},
+{
+"tipo": "acao",
+"cap": "DIA 22 · OITO BATIDAS DE RAIVA",
+"plano": "som de um prato batendo; depois dez; depois centenas; ilustração 2D mostra mãos de macacão branco, verde e graxa batendo oito vezes nas mesas: \"TUM... TUM... TUM\"",
+"s": 215.22,
+"e": 218.56
+},
+{
+"tipo": "fala",
+"cap": "DIA 22 · OITO BATIDAS DE RAIVA",
+"sp": "NARRADOR",
+"texto": "Pela primeira vez em quarenta anos, as oito batidas não eram pra comida. Nem pra sentença. Eram de raiva.",
+"plano": "telão 2D pisca; o sorriso da Conselheira some e a tela corta para preto de repente",
+"i": 37,
+"s": 218.56,
+"e": 224.18
+},
+{
+"tipo": "fala",
+"cap": "DIA 22 · OITO BATIDAS DE RAIVA",
+"sp": "LUNA",
+"texto": "Ela desligou o telão no meio da fala. A minha mãe nunca fez isso.",
+"plano": "close 3/4 de Luna se levantando devagar do banco",
+"i": 38,
+"s": 224.18,
+"e": 228.22
+},
+{
+"tipo": "fala",
+"cap": "DIA 22 · OITO BATIDAS DE RAIVA",
+"sp": "BIA",
+"texto": "E agora? O abrigo inteiro tá com medo e o Antony sumiu lá em cima.",
+"plano": "contraplano 3/4 de Bia levantando também",
+"i": 39,
+"s": 228.22,
+"e": 232.32
+},
+{
+"tipo": "fala",
+"cap": "DIA 22 · OITO BATIDAS DE RAIVA",
+"sp": "LUNA",
+"texto": "No arquivo tem uma segunda gaveta. Mais funda que a pasta T um. Só abre com a senha pessoal da minha mãe.",
+"plano": "médio 3/4 das duas andando de perfil em direção à saída do refeitório",
+"i": 40,
+"s": 232.32,
+"e": 240.12
+},
+{
+"tipo": "fala",
+"cap": "DIA 22 · OITO BATIDAS DE RAIVA",
+"sp": "NARRADOR",
+"texto": "Se a Conselheira Helena tava tremendo atrás do telão... que segredo tava guardado naquela gaveta?",
+"plano": "close 3/4 de Luna olhando para a escada que sobe ao Andar 4",
+"i": 41,
+"s": 240.12,
+"e": 244.94
+},
+{
+"tipo": "acao",
+"cap": "DIA 22 · OITO BATIDAS DE RAIVA",
+"plano": "selo na tela \"DIA 22 · OXIGÊNIO: 52% · RAÇÃO: ZERO\"",
+"s": 244.94,
+"e": 246.24
+},
+{
+"tipo": "fala",
+"cap": "DIA 22 · O OUTRO ANTONY",
+"sp": "NARRADOR",
+"texto": "De volta ao Andar 1, a Bia do Turno um não teve mais como esconder.",
+"plano": "alojamento do Turno 1; Bia do Turno 1 senta de perfil numa cama; Antony parado de lado segurando o macacão cinza",
+"i": 42,
+"s": 246.24,
+"e": 249.7
+},
+{
+"tipo": "fala",
+"cap": "DIA 22 · O OUTRO ANTONY",
+"sp": "BIA1",
+"texto": "Ano trinta e nove. O outro você subiu. Condenado pelo Conselho, do mesmo jeito.",
+"plano": "close 3/4 de Bia do Turno 1 olhando para o chão",
+"i": 43,
+"s": 249.7,
+"e": 254.58
+},
+{
+"tipo": "fala",
+"cap": "DIA 22 · O OUTRO ANTONY",
+"sp": "ANTONY",
+"texto": "Espera. O ano trinta e nove foi o ano em que eu nasci. Como ele subiu no ano em que eu nasci?",
+"plano": "contraplano 3/4 de Antony inclinando o corpo para frente",
+"i": 44,
+"s": 254.58,
+"e": 260.22
+},
+{
+"tipo": "fala",
+"cap": "DIA 22 · O OUTRO ANTONY",
+"sp": "BIA1",
+"texto": "Porque você não nasceu bebê, Antony. Quando uma cópia sobe e não volta, o sistema acorda outra já adulta lá embaixo. Com todas as memórias do original gravadas.",
+"plano": "inserto 2D: linha do tempo mostrando \"ANO 39 · CÓPIA A SOBE\" e \"CÓPIA B ACORDA NO ANDAR 30\"",
+"i": 45,
+"s": 260.22,
+"e": 269.54
+},
+{
+"tipo": "fala",
+"cap": "DIA 22 · O OUTRO ANTONY",
+"sp": "NARRADOR",
+"texto": "Doze meses. Era só isso que você tinha de vida de verdade. Todo o resto... era lembrança emprestada.",
+"plano": "close 3/4 de Antony imóvel; a mão dele solta o macacão em cima da cama",
+"i": 46,
+"s": 269.54,
+"e": 274.84
+},
+{
+"tipo": "fala",
+"cap": "DIA 22 · O OUTRO ANTONY",
+"sp": "ANTONY",
+"texto": "Então crescer com a Bia... arrumar a alavanca do poço... nada disso aconteceu?",
+"plano": "close lateral de Antony olhando para a própria mão",
+"i": 47,
+"s": 274.84,
+"e": 279.72
+},
+{
+"tipo": "fala",
+"cap": "DIA 22 · O OUTRO ANTONY",
+"sp": "BIA1",
+"texto": "Aconteceu antes de você. E com os outros Antonys antes de você. O jeito que você cuida dela... isso nunca foi mentira.",
+"plano": "médio 3/4 de Bia do Turno 1 levantando e parando a um passo dele",
+"i": 48,
+"s": 279.72,
+"e": 286.88
+},
+{
+"tipo": "fala",
+"cap": "DIA 22 · O OUTRO ANTONY",
+"sp": "ANTONY",
+"texto": "E o Antony do ano trinta e nove? Ele que gravou a fita e jogou a mochila no poço. Onde ele tá?",
+"plano": "contraplano 3/4 de Antony, voz firme",
+"i": 49,
+"s": 286.88,
+"e": 292.66
+},
+{
+"tipo": "fala",
+"cap": "DIA 22 · O OUTRO ANTONY",
+"sp": "BIA1",
+"texto": "Ele não acreditava que lá fora era o fim. Uma noite, ele forçou a escotilha de saída. O sistema trancou a porta atrás dele... e ele nunca mais voltou.",
+"plano": "corredor de painéis do Andar 1; Bia do Turno 1 aponta de perfil para uma escada curta que leva a uma escotilha âmbar no teto",
+"i": 50,
+"s": 292.66,
+"e": 301.18
+},
+{
+"tipo": "fala",
+"cap": "DIA 22 · O OUTRO ANTONY",
+"sp": "NARRADOR",
+"texto": "Ele saiu. Ou o abrigo matou ele lá fora. Mas se aquela escotilha abriu uma vez... por que nunca mais abriu de novo?",
+"plano": "contra-plongée da escotilha âmbar no teto sob luz branca fria",
+"i": 51,
+"s": 301.18,
+"e": 306.72
+},
+{
+"tipo": "acao",
+"cap": "DIA 22 · O OUTRO ANTONY",
+"plano": "selo na tela \"DIA 22 · OXIGÊNIO: 44% · RAÇÃO: ZERO\"",
+"s": 306.72,
+"e": 307.9
+},
+{
+"tipo": "fala",
+"cap": "DIA 23 · O MEDO DA CONSELHEIRA",
+"sp": "NARRADOR",
+"texto": "Dia vinte e três. No arquivo vazio do Andar 4, a Luna digitou a data do próprio aniversário no cofre da mãe.",
+"plano": "arquivo em luz azulada; Luna ajoelhada de perfil diante de uma gaveta de aço; Bia observa de pé ao lado",
+"i": 52,
+"s": 307.9,
+"e": 313.78
+},
+{
+"tipo": "acao",
+"cap": "DIA 23 · O MEDO DA CONSELHEIRA",
+"plano": "clique metálico; a gaveta abre; Luna pega uma pasta âmbar com o carimbo \"PROTOCOLO AURORA\"",
+"s": 313.78,
+"e": 315.96
+},
+{
+"tipo": "fala",
+"cap": "DIA 23 · O MEDO DA CONSELHEIRA",
+"sp": "BIA",
+"texto": "\"Aos quarenta anos, o Turno dois acorda. O oxigênio dos andares dois a trinta é desligado.\"",
+"plano": "inserto 2D da página datilografada com a frase sublinhada em âmbar",
+"i": 53,
+"s": 315.96,
+"e": 321.2
+},
+{
+"tipo": "fala",
+"cap": "DIA 23 · O MEDO DA CONSELHEIRA",
+"sp": "NARRADOR",
+"texto": "Não era um defeito. Era o plano desde o primeiro dia.",
+"plano": "close 3/4 de Bia e Luna lado a lado, olhos arregalados",
+"i": 54,
+"s": 321.2,
+"e": 323.72
+},
+{
+"tipo": "fala",
+"cap": "DIA 23 · O MEDO DA CONSELHEIRA",
+"sp": "CONSELHO",
+"texto": "Luna... para de ler. Vem aqui fora.",
+"plano": "alto-falante do arquivo acende; a voz da Conselheira treme pela primeira vez",
+"i": 55,
+"s": 323.72,
+"e": 326.66
+},
+{
+"tipo": "fala",
+"cap": "DIA 23 · O MEDO DA CONSELHEIRA",
+"sp": "NARRADOR",
+"texto": "Pela primeira vez na vida, a porta dupla do Conselho se abriu sozinha. Só uma fresta.",
+"plano": "corredor branco; Luna e Bia param de perfil diante da porta dupla entreaberta; uma silhueta de perfil aparece na sombra lá dentro",
+"i": 56,
+"s": 326.66,
+"e": 332.02
+},
+{
+"tipo": "fala",
+"cap": "DIA 23 · O MEDO DA CONSELHEIRA",
+"sp": "CONSELHO",
+"texto": "Eu também sou uma cópia, filha. Descobri há dez anos. Cortei a luz, tranquei a estufa, mandei o Antony subir... tudo pra atrasar o relógio. Porque quando os originais acordarem... você morre.",
+"plano": "close lateral da fresta da porta; a silhueta da Conselheira apoia a mão na madeira",
+"i": 57,
+"s": 332.02,
+"e": 344.24
+},
+{
+"tipo": "fala",
+"cap": "DIA 23 · O MEDO DA CONSELHEIRA",
+"sp": "LUNA",
+"texto": "Então para de atrasar e ajuda a gente. Me dá o cartão do rádio do poço. O Antony tá lá em cima.",
+"plano": "close 3/4 de Luna com lágrimas nos olhos, mão estendida",
+"i": 58,
+"s": 344.24,
+"e": 350.74
+},
+{
+"tipo": "acao",
+"cap": "DIA 23 · O MEDO DA CONSELHEIRA",
+"plano": "um cartão magnético branco desliza por baixo da fresta da porta e para no pé de Luna; ela ajoelha de perfil e pega o cartão",
+"s": 350.74,
+"e": 352.98
+},
+{
+"tipo": "fala",
+"cap": "DIA 23 · O MEDO DA CONSELHEIRA",
+"sp": "NARRADOR",
+"texto": "Agora a Luna tinha a chave. Mas com o ar acabando a cada minuto... será que ainda dava tempo de falar com o Andar 1?",
+"plano": "médio 3/4 de Luna e Bia virando juntas para o corredor",
+"i": 59,
+"s": 352.98,
+"e": 358.74
+},
+{
+"tipo": "acao",
+"cap": "DIA 23 · O MEDO DA CONSELHEIRA",
+"plano": "selo na tela \"DIA 23 · OXIGÊNIO: 33% · RAÇÃO: ZERO\"",
+"s": 358.74,
+"e": 360.02
+},
+{
+"tipo": "fala",
+"cap": "DIA 23 · PROTOCOLO AURORA",
+"sp": "NARRADOR",
+"texto": "No mesmo instante, todas as luzes do Andar 1 ficaram vermelhas.",
+"plano": "sala de controle do Andar 1: painéis curvos, monitores acendem em âmbar; portas automáticas deslizam e travam",
+"i": 60,
+"s": 360.02,
+"e": 363.68
+},
+{
+"tipo": "fala",
+"cap": "DIA 23 · PROTOCOLO AURORA",
+"sp": "NARRADOR",
+"texto": "No telão central, o contador chegou a zero. Quarenta anos completos.",
+"plano": "inserto 2D no monitor gigante: \"40 ANOS · PROTOCOLO AURORA ATIVO · DESVIANDO OXIGÊNIO DOS ANDARES 2–30\"",
+"i": 61,
+"s": 363.68,
+"e": 367.46
+},
+{
+"tipo": "fala",
+"cap": "DIA 23 · PROTOCOLO AURORA",
+"sp": "ANTONY",
+"texto": "Olha as cápsulas! As luzes mudaram de azul pra verde!",
+"plano": "janela de vidro da sala de controle; pelo vidro, o corredor de cápsulas pulsa em luz verde; Antony aponta de perfil",
+"i": 62,
+"s": 367.46,
+"e": 371.04
+},
+{
+"tipo": "fala",
+"cap": "DIA 23 · PROTOCOLO AURORA",
+"sp": "BIA1",
+"texto": "O despertar começou. O sistema tá puxando o ar do abrigo inteiro pra encher os pulmões deles. Não tem oxigênio pra seiscentas pessoas, Antony.",
+"plano": "médio 3/4 de Bia do Turno 1 diante do painel de controle",
+"i": 63,
+"s": 371.04,
+"e": 379.5
+},
+{
+"tipo": "fala",
+"cap": "DIA 23 · PROTOCOLO AURORA",
+"sp": "ANTONY",
+"texto": "Então cancela! Desliga essa coisa!",
+"plano": "contraplano 3/4 de Antony andando até o console",
+"i": 64,
+"s": 379.5,
+"e": 381.5
+},
+{
+"tipo": "fala",
+"cap": "DIA 23 · PROTOCOLO AURORA",
+"sp": "BIA1",
+"texto": "Só existem dois comandos manuais. Um termina o despertar do Turno dois. O outro devolve o ar pros andares de baixo... e desliga todas as cápsulas pra sempre.",
+"plano": "close lateral: a mão dela levanta uma tampa de vidro no console, revelando o botão azul e o botão verde",
+"i": 65,
+"s": 381.5,
+"e": 390.22
+},
+{
+"tipo": "acao",
+"cap": "DIA 23 · PROTOCOLO AURORA",
+"plano": "o interfone antigo do poço na parede dá um estalo e acende uma luz amarela",
+"s": 390.22,
+"e": 392.7
+},
+{
+"tipo": "fala",
+"cap": "DIA 23 · PROTOCOLO AURORA",
+"sp": "NARRADOR",
+"texto": "E bem na hora em que o seu mundo travou... o rádio do poço tocou. Como você escolhe quem merece viver?",
+"plano": "close 3/4 de Antony virando a cabeça para o interfone piscando",
+"i": 66,
+"s": 392.7,
+"e": 397.62
+},
+{
+"tipo": "acao",
+"cap": "DIA 23 · PROTOCOLO AURORA",
+"plano": "selo na tela \"DIA 23 · OXIGÊNIO: 22% · RAÇÃO: ZERO\"",
+"s": 397.62,
+"e": 398.84
+},
+{
+"tipo": "fala",
+"cap": "DIA 24 · A VOZ NO POÇO",
+"sp": "NARRADOR",
+"texto": "Dia vinte e quatro. No Andar 30, a Luna passou o cartão da mãe no painel do poço. O ar já mal entrava no peito.",
+"plano": "plataforma do poço em meia-luz; Luna encosta o cartão no leitor; Bia sentada no degrau respira fundo",
+"i": 67,
+"s": 398.84,
+"e": 404.98
+},
+{
+"tipo": "fala",
+"cap": "DIA 24 · A VOZ NO POÇO",
+"sp": "BIA",
+"texto": "Alô? Andar um? Mecânico, se você tiver me ouvindo... eu ainda vou ficar com suas fichas de luz.",
+"plano": "Bia se apoia na parede em 3/4 e aperta o botão do interfone, sorriso fraco",
+"i": 68,
+"s": 404.98,
+"e": 410.18
+},
+{
+"tipo": "fala",
+"cap": "DIA 24 · A VOZ NO POÇO",
+"sp": "ANTONY",
+"texto": "Bia! Eu tô aqui! Como vocês tão?",
+"plano": "sala de controle do Andar 1; Antony aperta o botão do interfone na parede, de perfil",
+"i": 69,
+"s": 410.18,
+"e": 412.48
+},
+{
+"tipo": "fala",
+"cap": "DIA 24 · A VOZ NO POÇO",
+"sp": "BIA",
+"texto": "O ar tá acabando, Antony. Metade do andar vinte já desmaiou. A gente sabe do protocolo. Eles vão desligar a gente.",
+"plano": "contraplano no poço: Bia tosse apoiada no ombro de Luna, as duas em 3/4",
+"i": 70,
+"s": 412.48,
+"e": 418.38
+},
+{
+"tipo": "fala",
+"cap": "DIA 24 · A VOZ NO POÇO",
+"sp": "BIA1",
+"texto": "A voz dela... eu nem lembrava que eu falava desse jeito.",
+"plano": "sala de controle; close 3/4 de Bia do Turno 1 parada atrás de Antony, olhos marejados",
+"i": 71,
+"s": 418.38,
+"e": 421.86
+},
+{
+"tipo": "fala",
+"cap": "DIA 24 · A VOZ NO POÇO",
+"sp": "LUNA",
+"texto": "Antony, você tem que devolver o ar agora! Não dá pra aguentar mais dez minutos!",
+"plano": "no poço, Luna aperta o botão do interfone de perfil",
+"i": 72,
+"s": 421.86,
+"e": 428.1
+},
+{
+"tipo": "fala",
+"cap": "DIA 24 · A VOZ NO POÇO",
+"sp": "NARRADOR",
+"texto": "E foi assim que você chegou de volta àquele momento. A mão parada entre dois botões.",
+"plano": "retorno ao começo: close lateral da mão de Antony no ar sobre o botão azul e o botão verde",
+"i": 73,
+"s": 428.1,
+"e": 432.44
+},
+{
+"tipo": "fala",
+"cap": "DIA 24 · A VOZ NO POÇO",
+"sp": "BIA1",
+"texto": "O tempo acabou, Antony. Seiscentas vidas na sua frente. Qual botão você aperta?",
+"plano": "close 3/4 de Bia do Turno 1 olhando para ele sob a luz âmbar de emergência",
+"i": 74,
+"s": 432.44,
+"e": 437.08
+},
+{
+"tipo": "acao",
+"cap": "DIA 24 · A VOZ NO POÇO",
+"plano": "selo na tela \"DIA 24 · OXIGÊNIO: 11% · RAÇÃO: ZERO\"",
+"s": 437.08,
+"e": 438.28
+},
+{
+"tipo": "fala",
+"cap": "DIA 24 · A TERCEIRA OPÇÃO",
+"sp": "NARRADOR",
+"texto": "Você olhou pro botão azul. Olhou pro verde. E lembrou da única regra dos de graxa.",
+"plano": "close 3/4 de Antony sob a luz âmbar de emergência; o olhar dele desliza para o lado do console",
+"i": 75,
+"s": 438.28,
+"e": 442.7
+},
+{
+"tipo": "fala",
+"cap": "DIA 24 · A TERCEIRA OPÇÃO",
+"sp": "ANTONY",
+"texto": "Quando uma máquina só te dá duas escolhas ruins... você abre a caixa e procura o terceiro fio.",
+"plano": "Antony anda dois passos de perfil e para diante de um painel empoeirado com a placa \"VENTILAÇÃO EXTERNA\"",
+"i": 76,
+"s": 442.7,
+"e": 448.52
+},
+{
+"tipo": "fala",
+"cap": "DIA 24 · A TERCEIRA OPÇÃO",
+"sp": "BIA1",
+"texto": "Nem encosta nisso! O ar lá fora é veneno! Foi por isso que a gente trancou tudo há quarenta anos!",
+"plano": "Bia do Turno 1 para ao lado dele em 3/4, apontando para a placa",
+"i": 77,
+"s": 448.52,
+"e": 454.22
+},
+{
+"tipo": "fala",
+"cap": "DIA 24 · A TERCEIRA OPÇÃO",
+"sp": "ANTONY",
+"texto": "\"Embaixo é seguro, e em cima é o fim.\" Foi a maior mentira que contaram pra gente. Primeiro, a gente corta a luz desse andar e pausa as cápsulas. No fundo a gente sabe viver no escuro.",
+"plano": "close lateral: a mão de Antony puxa a alavanca geral de energia do Andar 1",
+"i": 78,
+"s": 454.22,
+"e": 464.58
+},
+{
+"tipo": "acao",
+"cap": "DIA 24 · A TERCEIRA OPÇÃO",
+"plano": "as luzes do Andar 1 apagam; as cápsulas voltam a piscar em azul estável; corte rápido para a estufa lá embaixo: a grade de ar sopra forte, as folhas do Jorge balançam e Bia e Luna puxam o ar aliviadas",
+"s": 464.58,
+"e": 467.74
+},
+{
+"tipo": "fala",
+"cap": "DIA 24 · A TERCEIRA OPÇÃO",
+"sp": "NARRADOR",
+"texto": "O ar voltou pros andares de baixo. Por vinte e quatro horas, ninguém morria. Nem embaixo, nem nas cápsulas.",
+"plano": "sala de controle no escuro; apenas um monitor acende em luz branca: \"SENSOR EXTERNO — ANALISANDO\"",
+"i": 79,
+"s": 467.74,
+"e": 472.74
+},
+{
+"tipo": "fala",
+"cap": "DIA 24 · A TERCEIRA OPÇÃO",
+"sp": "NARRADOR",
+"texto": "E então o sensor da superfície mostrou um número que fez a Bia do Turno um perder a fala.",
+"plano": "inserto 2D do monitor: \"AR EXTERNO: 100% RESPIRÁVEL · RADIAÇÃO: ZERO · SEGURO HÁ 25 ANOS\"",
+"i": 80,
+"s": 472.74,
+"e": 478.1
+},
+{
+"tipo": "fala",
+"cap": "DIA 24 · A TERCEIRA OPÇÃO",
+"sp": "BIA1",
+"texto": "Vinte e cinco anos... o ar lá fora tá limpo há vinte e cinco anos?",
+"plano": "close 3/4 de Bia do Turno 1 iluminada pela tela branca, mão na boca",
+"i": 81,
+"s": 478.1,
+"e": 481.94
+},
+{
+"tipo": "fala",
+"cap": "DIA 24 · A TERCEIRA OPÇÃO",
+"sp": "NARRADOR",
+"texto": "Se o planeta se curou faz um quarto de século... por que ninguém nunca abriu o Abrigo 30?",
+"plano": "close 3/4 de Antony olhando para a tela",
+"i": 82,
+"s": 481.94,
+"e": 486.2
+},
+{
+"tipo": "acao",
+"cap": "DIA 24 · A TERCEIRA OPÇÃO",
+"plano": "selo na tela \"DIA 24 · OXIGÊNIO: 19% (ESTÁVEL) · RESERVA: 24 HORAS\"",
+"s": 486.2,
+"e": 487.78
+},
+{
+"tipo": "fala",
+"cap": "DIA 24 · AS OITO BATIDAS",
+"sp": "NARRADOR",
+"texto": "Você apertou o último botão do painel. Câmera externa.",
+"plano": "close lateral do dedo de Antony apertando o botão \"CAM-00\"; estática na tela gigante",
+"i": 83,
+"s": 487.78,
+"e": 490.34
+},
+{
+"tipo": "acao",
+"cap": "DIA 24 · AS OITO BATIDAS",
+"plano": "a estática limpa; no monitor 2D, sol forte, céu azul limpo e vento balançando capim verde",
+"s": 490.34,
+"e": 494.1
+},
+{
+"tipo": "fala",
+"cap": "DIA 24 · AS OITO BATIDAS",
+"sp": "BIA1",
+"texto": "O céu... eu achei que ia morrer sem ver o azul de novo.",
+"plano": "médio 3/4 de Bia do Turno 1 olhando para o telão, rosto iluminado pelo brilho azul",
+"i": 84,
+"s": 494.1,
+"e": 496.96
+},
+{
+"tipo": "fala",
+"cap": "DIA 24 · AS OITO BATIDAS",
+"sp": "ANTONY",
+"texto": "Então acabou. Vamos abrir a escotilha e tirar todo mundo daqui.",
+"plano": "Antony aperta o botão \"ABRIR ESCOTILHA\"; o monitor pisca um aviso âmbar: \"TRAVA EXTERNA ATIVA\"",
+"i": 85,
+"s": 496.96,
+"e": 501.04
+},
+{
+"tipo": "fala",
+"cap": "DIA 24 · AS OITO BATIDAS",
+"sp": "NARRADOR",
+"texto": "Trava externa. A porta não tava trancada por dentro. Alguém trancou vocês pelo lado de fora.",
+"plano": "close 3/4 de Antony e Bia do Turno 1 parados diante do aviso âmbar",
+"i": 86,
+"s": 501.04,
+"e": 505.64
+},
+{
+"tipo": "acao",
+"cap": "DIA 24 · AS OITO BATIDAS",
+"plano": "som metálico pesado ecoa do teto de aço acima deles; oito batidas lentas vindas de fora: \"TUM... TUM... TUM...\"",
+"s": 505.64,
+"e": 509.88
+},
+{
+"tipo": "fala",
+"cap": "DIA 24 · AS OITO BATIDAS",
+"sp": "BIA1",
+"texto": "Isso no teto... são as oito batidas. Mas quem tá lá em cima?",
+"plano": "contra-plongée dos dois de perfil olhando para a escotilha fechada no teto",
+"i": 87,
+"s": 509.88,
+"e": 513.62
+},
+{
+"tipo": "fala",
+"cap": "DIA 24 · AS OITO BATIDAS",
+"sp": "NARRADOR",
+"texto": "Na tela da câmera, uma figura de macacão cinza entra no quadro sob o sol. Uma cicatriz na sobrancelha. E o rosto... era o seu.",
+"plano": "monitor 2D: o Antony do ano 39 para de perfil ao lado da escotilha acorrentada por fora e vira o rosto em 3/4 para a lente",
+"i": 88,
+"s": 513.62,
+"e": 520.32
+},
+{
+"tipo": "fala",
+"cap": "DIA 24 · AS OITO BATIDAS",
+"sp": "NARRADOR",
+"texto": "Ele levanta o braço e aponta pro vale atrás dele. E a câmera abre.",
+"plano": "inserto 2D no monitor: a visão recua sobre o gramado verde; trinta escotilhas metálicas idênticas aparecem enfileiradas até o horizonte, numeradas 28, 29, 30, 31",
+"i": 89,
+"s": 520.32,
+"e": 523.88
+},
+{
+"tipo": "fala",
+"cap": "DIA 24 · AS OITO BATIDAS",
+"sp": "NARRADOR",
+"texto": "O Abrigo 30 nunca foi o único. E nunca foi um abrigo. Quem trancou vocês lá dentro... e como o outro Antony escapou? O episódio três vem aí. Se inscreve pra não perder e comenta: você teria apertado qual botão?",
+"plano": "close 3/4 de Antony em choque diante do telão; corte para letreiro \"O ABRIGO 30 — EPISÓDIO 3\"",
+"i": 90,
+"s": 523.88,
+"e": 534.18
+},
+{
+"tipo": "acao",
+"cap": "DIA 24 · AS OITO BATIDAS",
+"plano": "tela escurece ao som de uma última batida metálica no aço",
+"s": 534.18,
+"e": 536.18
+}
+]
