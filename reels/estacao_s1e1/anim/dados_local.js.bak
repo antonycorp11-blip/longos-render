@@ -1,0 +1,24 @@
+// O mesmo plano serve de fonte para a direção, a legenda e a duração.
+// Quando a voz definitiva alterar s/e, basta atualizar anim/planos.json.
+export const PLANOS = await fetch('./planos.json').then(r => {
+  if (!r.ok) throw new Error(`planos.json: HTTP ${r.status}`);
+  return r.json();
+});
+
+export const FALAS = PLANOS.filter(p => p.tipo === 'fala').map(p => ({ s: p.s, e: p.e, sp: p.sp }));
+export const WORDS = PLANOS.flatMap(p => {
+  if (p.tipo !== 'fala') return [];
+  const palavras = p.texto.match(/\S+/g) || [];
+  // Distribuição provisória. A folha de voz pode substituir esses intervalos.
+  const pesos = palavras.map(w => Math.max(1, w.replace(/[^\p{L}\p{N}]/gu, '').length ** .65));
+  const total = pesos.reduce((a, b) => a + b, 0);
+  const margem = Math.min(.18, (p.e - p.s) * .04);
+  const dur = Math.max(.01, p.e - p.s - 2 * margem);
+  let soma = 0;
+  return palavras.map((w, i) => {
+    const s = p.s + margem + dur * soma / total;
+    soma += pesos[i];
+    const e = p.s + margem + dur * soma / total;
+    return { w, s, e, sp: p.sp };
+  });
+});
