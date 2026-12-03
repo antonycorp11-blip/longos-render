@@ -1,0 +1,913 @@
+[
+{
+"tipo": "fala",
+"cap": "DIA 5 · QUEM ESTÁ NA ECLUSA?",
+"sp": "NARRADOR",
+"texto": "Em Marte, o silêncio mata mais rápido que o frio. Só que hoje tem alguém batendo na sua porta.",
+"plano": "Antony em 3/4 direito na eclusa sob luz âmbar de emergência piscando, mão direita parada a dois dedos do botão verde; selo na tela: SOL 5 · COMIDA: 86 DIAS · OXIGÊNIO: 61%.",
+"i": 0,
+"s": 0.0,
+"e": 5.0
+},
+{
+"tipo": "fala",
+"cap": "DIA 5 · QUEM ESTÁ NA ECLUSA?",
+"sp": "LUNA",
+"texto": "Antony, meu oxigênio acabou! Abre a eclusa agora!",
+"plano": "close lateral no rádio preso ao cinto de Antony, ondas de áudio âmbar oscilando no visor pequeno.",
+"i": 1,
+"s": 5.0,
+"e": 8.66
+},
+{
+"tipo": "fala",
+"cap": "DIA 5 · QUEM ESTÁ NA ECLUSA?",
+"sp": "PARAFUSO",
+"texto": "Antony, não aperta. O sinal dela nunca veio de quarenta quilômetros.",
+"plano": "Parafuso de perfil esquerdo ao lado de Antony na eclusa, braço mecânico apontando para a porta fechada.",
+"i": 2,
+"s": 8.66,
+"e": 12.74
+},
+{
+"tipo": "fala",
+"cap": "DIA 5 · QUEM ESTÁ NA ECLUSA?",
+"sp": "NARRADOR",
+"texto": "Como você terminou preso sozinho no planeta vermelho... com alguém implorando para entrar?",
+"plano": "Antony de perfil direito encarando o vidro embaçado da eclusa, mão direita fechando em punho.",
+"i": 3,
+"s": 12.74,
+"e": 16.76
+},
+{
+"tipo": "fala",
+"cap": "DIA 1 · A NAVE PARTIU SEM VOCÊ",
+"sp": "NARRADOR",
+"texto": "Quatro dias antes. Você é Antony, dezenove anos, eletricista da Base Ares, e acabou de acordar no pior lugar possível.",
+"plano": "Antony em 3/4 esquerdo sentado no chão do depósito com contêineres cinzas, mão esquerda esfregando a testa suja de poeira; selo na tela: SOL 1 · COMIDA: 90 DIAS.",
+"i": 4,
+"s": 16.76,
+"e": 23.1
+},
+{
+"tipo": "acao",
+"cap": "DIA 1 · A NAVE PARTIU SEM VOCÊ",
+"plano": "poeira fina cai do teto do depósito enquanto um estrondo grave de foguete faz os contêineres tremerem; luz amarela pisca acima da porta.",
+"s": 23.1,
+"e": 26.24
+},
+{
+"tipo": "fala",
+"cap": "DIA 1 · A NAVE PARTIU SEM VOCÊ",
+"sp": "ANTONY",
+"texto": "Ei! Esperem! Eu tô preso aqui dentro!",
+"plano": "Antony de perfil direito parado diante da porta automática fechada do depósito, mão direita apertando o botão âmbar sem resposta.",
+"i": 5,
+"s": 26.24,
+"e": 28.46
+},
+{
+"tipo": "fala",
+"cap": "DIA 1 · A NAVE PARTIU SEM VOCÊ",
+"sp": "NARRADOR",
+"texto": "O chão vibra inteiro. Pela janela estreita lá no alto, uma coluna de fogo branco rasga o céu alaranjado. A nave Horizonte-Quatro está decolando. Sem você.",
+"plano": "Antony em 3/4 esquerdo olhando para o alto do depósito, reflexo laranja atravessando o rosto, mãos abaixadas ao lado do corpo.",
+"i": 6,
+"s": 28.46,
+"e": 36.26
+},
+{
+"tipo": "acao",
+"cap": "DIA 1 · A NAVE PARTIU SEM VOCÊ",
+"plano": "a porta automática do depósito desliza para o lado com um assobio; Parafuso aparece parado de perfil esquerdo no corredor com portas automáticas, garra direita soltando um cabo do leitor lateral.",
+"s": 36.26,
+"e": 38.38
+},
+{
+"tipo": "fala",
+"cap": "DIA 1 · A NAVE PARTIU SEM VOCÊ",
+"sp": "PARAFUSO",
+"texto": "Bom dia, Antony. Boa notícia: destravei a fechadura. Má notícia: a tripulação partiu há quarenta e dois segundos.",
+"plano": "Parafuso em 3/4 esquerdo no corredor com portas automáticas, cabeça cilíndrica girando devagar em direção a Antony.",
+"i": 7,
+"s": 38.38,
+"e": 44.78
+},
+{
+"tipo": "fala",
+"cap": "DIA 1 · A NAVE PARTIU SEM VOCÊ",
+"sp": "ANTONY",
+"texto": "Quarenta e dois segundos?! Como ninguém percebeu que faltava o eletricista da base?",
+"plano": "Antony de perfil direito andando rápido pelo corredor com portas automáticas ao lado de Parafuso, mão esquerda apontando para a escada metálica.",
+"i": 8,
+"s": 44.78,
+"e": 49.76
+},
+{
+"tipo": "fala",
+"cap": "DIA 1 · A NAVE PARTIU SEM VOCÊ",
+"sp": "NARRADOR",
+"texto": "Você sobe a escada e atravessa a passarela metálica até a sala de controle, torcendo para tudo isso ser só uma pegadinha sem graça.",
+"plano": "Antony em 3/4 esquerdo subindo a escada metálica e entrando na passarela estreita, mão direita deslizando pelo corrimão.",
+"i": 9,
+"s": 49.76,
+"e": 56.26
+},
+{
+"tipo": "acao",
+"cap": "DIA 1 · A NAVE PARTIU SEM VOCÊ",
+"plano": "sala de controle; monitor 2D mostra ilustração do mapa orbital de Marte com o ícone da nave Horizonte-Quatro subindo longe do ponto âmbar da base, enquanto vozes distantes somem no áudio gravado.",
+"s": 56.26,
+"e": 59.3
+},
+{
+"tipo": "fala",
+"cap": "DIA 1 · A NAVE PARTIU SEM VOCÊ",
+"sp": "NARRADOR",
+"texto": "Não é pegadinha. Você senta diante do console principal e aperta o botão de emergência para falar com a Terra. Só entra chiado.",
+"plano": "Antony de perfil esquerdo sentado na sala de controle, mão direita apertando o botão do microfone no painel principal.",
+"i": 10,
+"s": 59.3,
+"e": 66.42
+},
+{
+"tipo": "fala",
+"cap": "DIA 1 · A NAVE PARTIU SEM VOCÊ",
+"sp": "ANTONY",
+"texto": "Controle da Terra, aqui é o Antony, Base Ares! A Horizonte-Quatro decolou sem mim! Alguém tá ouvindo?!",
+"plano": "Antony em 3/4 direito inclinado perto do microfone da sala de controle, mão esquerda segurando a borda da mesa.",
+"i": 11,
+"s": 66.42,
+"e": 72.68
+},
+{
+"tipo": "fala",
+"cap": "DIA 1 · A NAVE PARTIU SEM VOCÊ",
+"sp": "PARAFUSO",
+"texto": "Antony, mesmo se a antena funcionasse, sua mensagem levaria vinte minutos para chegar à Terra. E mais vinte minutos para a resposta voltar.",
+"plano": "Parafuso de perfil esquerdo ao lado do console da sala de controle, garra apontando para o ícone âmbar de antena quebrada no monitor 2D.",
+"i": 12,
+"s": 72.68,
+"e": 79.7
+},
+{
+"tipo": "fala",
+"cap": "DIA 1 · A NAVE PARTIU SEM VOCÊ",
+"sp": "NARRADOR",
+"texto": "Primeiro sistema quebrado. O jato da decolagem e o vento da tempestade arrebentaram a antena de longo alcance. Você ficou completamente mudo para a Terra.",
+"plano": "close no monitor 2D da sala de controle exibindo SEM SINAL TERRA e atraso de 20 MIN; selo na tela: SOL 1 · COMIDA: 90 DIAS.",
+"i": 13,
+"s": 79.7,
+"e": 87.4
+},
+{
+"tipo": "fala",
+"cap": "DIA 1 · A NAVE PARTIU SEM VOCÊ",
+"sp": "ANTONY",
+"texto": "Tá, calma. Eles vão contar as cadeiras lá dentro, notar que sobrou um cinto vazio e dar meia-volta, né?",
+"plano": "Antony em 3/4 esquerdo encostado na cadeira da sala de controle, mão direita coçando a nuca.",
+"i": 14,
+"s": 87.4,
+"e": 93.96
+},
+{
+"tipo": "fala",
+"cap": "DIA 1 · A NAVE PARTIU SEM VOCÊ",
+"sp": "PARAFUSO",
+"texto": "Negativo. A janela orbital entre a Terra e Marte já fechou. A próxima nave de resgate só pode chegar em quinhentos dias.",
+"plano": "Parafuso de perfil direito diante da tela da sala de controle, visor no peito exibindo o número 500 em amarelo.",
+"i": 15,
+"s": 93.96,
+"e": 100.08
+},
+{
+"tipo": "fala",
+"cap": "DIA 1 · A NAVE PARTIU SEM VOCÊ",
+"sp": "ANTONY",
+"texto": "Quinhentos dias? E quanto a gente tem de comida nos contêineres?",
+"plano": "Antony de perfil esquerdo parando ao lado de Parafuso, mão esquerda apoiada no encosto da cadeira.",
+"i": 16,
+"s": 100.08,
+"e": 104.24
+},
+{
+"tipo": "fala",
+"cap": "DIA 1 · A NAVE PARTIU SEM VOCÊ",
+"sp": "PARAFUSO",
+"texto": "Noventa dias de ração embalada. Se você dividir cada barra de proteína por cinco e meio, sobrevive perfeitamente... desmaiado de fome.",
+"plano": "Parafuso em 3/4 direito inclinando a cabeça com luz verde simpática no visor.",
+"i": 17,
+"s": 104.24,
+"e": 110.98
+},
+{
+"tipo": "fala",
+"cap": "DIA 1 · A NAVE PARTIU SEM VOCÊ",
+"sp": "ANTONY",
+"texto": "Valeu pela força, lata velha. Fácil falar quando você só bebe eletricidade, né?",
+"plano": "Antony em 3/4 esquerdo soltando um meio sorriso cansado, mão direita dando um toque leve no ombro metálico de Parafuso.",
+"i": 18,
+"s": 110.98,
+"e": 115.7
+},
+{
+"tipo": "acao",
+"cap": "DIA 1 · A NAVE PARTIU SEM VOCÊ",
+"plano": "um chiado agudo corta o silêncio da sala de controle; a luz verde do rádio local VHF acende sozinha no canto direito do console.",
+"s": 115.7,
+"e": 118.94
+},
+{
+"tipo": "fala",
+"cap": "DIA 1 · A NAVE PARTIU SEM VOCÊ",
+"sp": "LUNA",
+"texto": "Alô? Base Ares? Tem alguém respirando aí dentro?",
+"plano": "close lateral no alto-falante do rádio local na sala de controle enquanto a mão direita de Antony pega o transmissor.",
+"i": 19,
+"s": 118.94,
+"e": 123.2
+},
+{
+"tipo": "fala",
+"cap": "DIA 1 · A NAVE PARTIU SEM VOCÊ",
+"sp": "ANTONY",
+"texto": "Respirando e muito furioso! Quem tá falando?!",
+"plano": "Antony de perfil direito na sala de controle, mão direita segurando o microfone do rádio perto do queixo.",
+"i": 20,
+"s": 123.2,
+"e": 126.18
+},
+{
+"tipo": "fala",
+"cap": "DIA 1 · A NAVE PARTIU SEM VOCÊ",
+"sp": "LUNA",
+"texto": "Aqui é a Luna. Geóloga da Base Boreal, a quarenta quilômetros ao norte. Meu veículo quebrou na tempestade e eu também perdi a nave.",
+"plano": "Antony em 3/4 esquerdo ouvindo o rádio na sala de controle, Parafuso parado de perfil direito atrás dele observando as ondas no monitor.",
+"i": 21,
+"s": 126.18,
+"e": 136.1
+},
+{
+"tipo": "fala",
+"cap": "DIA 1 · A NAVE PARTIU SEM VOCÊ",
+"sp": "NARRADOR",
+"texto": "Um alívio absurdo atravessa o seu peito. Você não é o único humano esquecido em Marte. Mas a frase seguinte congela o seu sangue.",
+"plano": "Antony de perfil esquerdo olhando o rádio na mão direita, sorriso desaparecendo aos poucos.",
+"i": 22,
+"s": 136.1,
+"e": 142.76
+},
+{
+"tipo": "fala",
+"cap": "DIA 1 · A NAVE PARTIU SEM VOCÊ",
+"sp": "LUNA",
+"texto": "Que bom que você conseguiu sair daquela porta travada no depósito, Antony. Achei que você ia passar a noite lá dentro.",
+"plano": "close lateral no visor do rádio local piscando verde enquanto estática preenche a sala de controle.",
+"i": 23,
+"s": 142.76,
+"e": 151.86
+},
+{
+"tipo": "fala",
+"cap": "DIA 1 · A NAVE PARTIU SEM VOCÊ",
+"sp": "NARRADOR",
+"texto": "Você nunca falou o seu nome no rádio. E nunca contou que ficou trancado no depósito. Como uma estranha a quarenta quilômetros sabe exatamente o que aconteceu com você?",
+"plano": "Antony em 3/4 direito imóvel na sala de controle, mão esquerda baixando devagar o transmissor sobre a mesa.",
+"i": 24,
+"s": 151.86,
+"e": 160.68
+},
+{
+"tipo": "fala",
+"cap": "DIA 2 · SOL FRACO E ESCURIDÃO",
+"sp": "NARRADOR",
+"texto": "Sol dois. Você acorda no alojamento sentindo a própria respiração virar fumaça branca no ar congelante.",
+"plano": "Antony de perfil esquerdo sentado na beira da cama no alojamento, mão direita puxando o zíper do macacão até o pescoço; selo na tela: SOL 2 · COMIDA: 89 DIAS.",
+"i": 25,
+"s": 160.68,
+"e": 165.96
+},
+{
+"tipo": "acao",
+"cap": "DIA 2 · SOL FRACO E ESCURIDÃO",
+"plano": "as lâmpadas brancas do alojamento piscam duas vezes e apagam; apenas a faixa âmbar de emergência perto do chão continua acesa.",
+"s": 165.96,
+"e": 168.04
+},
+{
+"tipo": "fala",
+"cap": "DIA 2 · SOL FRACO E ESCURIDÃO",
+"sp": "NARRADOR",
+"texto": "Você pega um pacote seco de ração na mesa e caminha para o corredor. Lá fora faz menos sessenta graus Celsius. Uma tempestade de poeira engoliu o horizonte, e em Marte o sol já nasce fraco, com menos da metade da luz da Terra.",
+"plano": "Antony de perfil direito andando pelo corredor com portas automáticas segurando um pacote de ração na mão esquerda enquanto a janela estreita mostra uma nuvem densa de poeira âmbar.",
+"i": 26,
+"s": 168.04,
+"e": 179.92
+},
+{
+"tipo": "fala",
+"cap": "DIA 2 · SOL FRACO E ESCURIDÃO",
+"sp": "PARAFUSO",
+"texto": "Segundo sistema quebrado, Antony. Os painéis solares cobertos de poeira caíram para quatro por cento. O inversor principal desarmou.",
+"plano": "Parafuso em 3/4 esquerdo na sala de controle apontando com a garra para a barra âmbar de bateria no monitor 2D.",
+"i": 27,
+"s": 179.92,
+"e": 186.76
+},
+{
+"tipo": "fala",
+"cap": "DIA 2 · SOL FRACO E ESCURIDÃO",
+"sp": "ANTONY",
+"texto": "E quanto tempo a gente tem antes do aquecimento apagar de vez?",
+"plano": "Antony de perfil direito parado atrás do console da sala de controle, mão direita apoiada no painel.",
+"i": 28,
+"s": 186.76,
+"e": 190.36
+},
+{
+"tipo": "fala",
+"cap": "DIA 2 · SOL FRACO E ESCURIDÃO",
+"sp": "PARAFUSO",
+"texto": "Três horas e doze minutos. Depois disso, a base iguala os menos sessenta graus lá de fora. Eu congelo por último, mas não recomendo a experiência.",
+"plano": "Parafuso de perfil esquerdo virando o visor para Antony, LED piscando em laranja.",
+"i": 29,
+"s": 190.36,
+"e": 197.6
+},
+{
+"tipo": "fala",
+"cap": "DIA 2 · SOL FRACO E ESCURIDÃO",
+"sp": "LUNA",
+"texto": "Se você estiver dando tapa no painel achando que é televisão velha, para agora, eletricista.",
+"plano": "close lateral no rádio sobre o console da sala de controle; a mão direita de Antony aperta o botão de resposta.",
+"i": 30,
+"s": 197.6,
+"e": 204.74
+},
+{
+"tipo": "fala",
+"cap": "DIA 2 · SOL FRACO E ESCURIDÃO",
+"sp": "ANTONY",
+"texto": "Primeiro: isso se chama ajuste percussivo. Segundo: desde quando geóloga entende de quadro elétrico?",
+"plano": "Antony em 3/4 direito falando no rádio na sala de controle, sobrancelha franzida, mão esquerda apoiada na cintura.",
+"i": 31,
+"s": 204.74,
+"e": 211.48
+},
+{
+"tipo": "fala",
+"cap": "DIA 2 · SOL FRACO E ESCURIDÃO",
+"sp": "LUNA",
+"texto": "Desde que eu li o manual da estação antes de embarcar, diferente de certos teimosos. Desce no depósito, pega um fusível azul e arma o desvio na caixa da passarela de cima.",
+"plano": "Parafuso de perfil esquerdo ao lado de Antony na sala de controle, gravando o gráfico de sinal no monitor lateral.",
+"i": 32,
+"s": 211.48,
+"e": 224.5
+},
+{
+"tipo": "fala",
+"cap": "DIA 2 · SOL FRACO E ESCURIDÃO",
+"sp": "ANTONY",
+"texto": "Beleza, sabe-tudo. Mas assim que a luz voltar, você vai me explicar como sabia do depósito ontem.",
+"plano": "Antony de perfil direito soltando o rádio na mesa e andando até a porta automática da sala de controle.",
+"i": 33,
+"s": 224.5,
+"e": 230.54
+},
+{
+"tipo": "fala",
+"cap": "DIA 2 · SOL FRACO E ESCURIDÃO",
+"sp": "NARRADOR",
+"texto": "A temperatura no corredor cai a cada minuto. Você volta ao depósito com contêineres, ajoelha diante da maleta metálica e pega o último fusível azul reserva.",
+"plano": "Antony ajoelhado de perfil esquerdo no depósito com contêineres, mão direita pegando um fusível azul dentro da maleta aberta.",
+"i": 34,
+"s": 230.54,
+"e": 238.44
+},
+{
+"tipo": "acao",
+"cap": "DIA 2 · SOL FRACO E ESCURIDÃO",
+"plano": "Antony sobe a escada metálica em 3/4 direito segurando o fusível na mão direita; Parafuso aguarda no topo da passarela com a lanterna acesa.",
+"s": 238.44,
+"e": 241.52
+},
+{
+"tipo": "fala",
+"cap": "DIA 2 · SOL FRACO E ESCURIDÃO",
+"sp": "NARRADOR",
+"texto": "Na passarela estreita, o metal range com o frio. Você abre a caixa do inversor, encaixa o fusível e aperta o botão de rearme com força.",
+"plano": "Antony de perfil esquerdo parado na passarela diante da caixa elétrica aberta, mão direita encaixando o fusível e apertando o botão verde.",
+"i": 35,
+"s": 241.52,
+"e": 248.44
+},
+{
+"tipo": "acao",
+"cap": "DIA 2 · SOL FRACO E ESCURIDÃO",
+"plano": "um zumbido elétrico sobe pela estrutura; as luzes brancas da passarela e dos corredores acendem fortes de novo.",
+"s": 248.44,
+"e": 250.76
+},
+{
+"tipo": "fala",
+"cap": "DIA 2 · SOL FRACO E ESCURIDÃO",
+"sp": "ANTONY",
+"texto": "Toma! Nunca duvide de um eletricista passando frio!",
+"plano": "Antony em 3/4 direito fechando a tampa da caixa elétrica na passarela com a mão direita, soltando um suspiro de alívio.",
+"i": 36,
+"s": 250.76,
+"e": 254.14
+},
+{
+"tipo": "fala",
+"cap": "DIA 2 · SOL FRACO E ESCURIDÃO",
+"sp": "PARAFUSO",
+"texto": "Bateria estabilizada em trinta e oito por cento. Aquecimento salvo. Só tem um problema, Antony... encontrei algo estranho no registro da porta de ontem.",
+"plano": "Parafuso de perfil esquerdo parado diante do painel da porta automática no corredor, garra conectada à entrada de diagnóstico.",
+"i": 37,
+"s": 254.14,
+"e": 261.52
+},
+{
+"tipo": "fala",
+"cap": "DIA 2 · SOL FRACO E ESCURIDÃO",
+"sp": "ANTONY",
+"texto": "O que foi? Curto-circuito na trava do depósito por causa da poeira estática?",
+"plano": "Antony descendo o último degrau da escada em 3/4 direito, mão esquerda apoiada no corrimão enquanto para perto do robô.",
+"i": 38,
+"s": 261.52,
+"e": 266.58
+},
+{
+"tipo": "fala",
+"cap": "DIA 2 · SOL FRACO E ESCURIDÃO",
+"sp": "PARAFUSO",
+"texto": "Nenhum curto-circuito. Cinco minutos antes da decolagem, alguém digitou um código manual na sala de controle para trancar você lá dentro.",
+"plano": "close lateral no visor do peito de Parafuso exibindo TRAVA MANUAL CONFIRMADA e o horário 06:14.",
+"i": 39,
+"s": 266.58,
+"e": 273.78
+},
+{
+"tipo": "fala",
+"cap": "DIA 2 · SOL FRACO E ESCURIDÃO",
+"sp": "NARRADOR",
+"texto": "Você encara o corredor vazio. Não foi azar. Não foi defeito elétrico. Se a tempestade não trancou aquela porta... quem da sua própria tripulação quis deixar você para morrer em Marte?",
+"plano": "Antony de perfil esquerdo imóvel no corredor com portas automáticas, mão direita parada no ar, olhar fixo na direção da sala de controle.",
+"i": 40,
+"s": 273.78,
+"e": 283.28
+},
+{
+"tipo": "fala",
+"cap": "DIA 3 · POEIRA VENENOSA NA ECLUSA",
+"sp": "NARRADOR",
+"texto": "Sol três. Um dos bancos dos painéis solares ainda não carrega. Para soltar o conector externo travado sem perder toda a bateria à noite, você precisa acionar a escotilha de serviço na eclusa.",
+"plano": "Antony em 3/4 direito na eclusa vestindo luvas grossas, mão direita segurando a alavanca da escotilha de serviço; selo na tela: SOL 3 · COMIDA: 88 DIAS · OXIGÊNIO: 78%.",
+"i": 41,
+"s": 283.28,
+"e": 293.26
+},
+{
+"tipo": "fala",
+"cap": "DIA 3 · POEIRA VENENOSA NA ECLUSA",
+"sp": "ANTONY",
+"texto": "Parafuso, fica de olho no medidor de pressão. Eu só vou girar o braço externo de limpeza e fechar a escotilha em dois segundos.",
+"plano": "Antony de perfil esquerdo junto à parede metálica da eclusa, mão esquerda apoiada na válvula amarela.",
+"i": 42,
+"s": 293.26,
+"e": 301.18
+},
+{
+"tipo": "fala",
+"cap": "DIA 3 · POEIRA VENENOSA NA ECLUSA",
+"sp": "PARAFUSO",
+"texto": "Alerta, Antony. A borracha de vedação está dura por causa dos menos sessenta graus. Se ela travar aberta meio centímetro, a poeira entra.",
+"plano": "Parafuso em 3/4 esquerdo parado atrás da faixa amarela da eclusa, garras prontas perto do painel interno.",
+"i": 43,
+"s": 301.18,
+"e": 307.78
+},
+{
+"tipo": "acao",
+"cap": "DIA 3 · POEIRA VENENOSA NA ECLUSA",
+"plano": "Antony puxa a alavanca da escotilha de serviço; o metal range alto, a fresta trava aberta por dois segundos e uma nuvem fina de poeira âmbar invade a eclusa antes de a tampa bater fechada.",
+"s": 307.78,
+"e": 311.22
+},
+{
+"tipo": "fala",
+"cap": "DIA 3 · POEIRA VENENOSA NA ECLUSA",
+"sp": "NARRADOR",
+"texto": "Terceiro sistema quebrado. A poeira de Marte não é areia normal: é regolito tóxico, carregado de percloratos finos como talco. Em segundos, o pó entope o purificador de ar e dispara o bloqueio biológico.",
+"plano": "luz âmbar de emergência gira dentro da eclusa tomada por névoa alaranjada; as portas automáticas do corredor fecham em sequência com pancadas secas; selo na tela: SOL 3 · COMIDA: 88 DIAS · OXIGÊNIO: 64%.",
+"i": 44,
+"s": 311.22,
+"e": 321.84
+},
+{
+"tipo": "fala",
+"cap": "DIA 3 · POEIRA VENENOSA NA ECLUSA",
+"sp": "ANTONY",
+"texto": "Cof! Cof! A porta selou! O filtro de ar travou inteiro!",
+"plano": "Antony ajoelhado de perfil direito no chão da eclusa, mão esquerda cobrindo o nariz e a boca, mão direita tentando puxar a grade do purificador.",
+"i": 45,
+"s": 321.84,
+"e": 325.38
+},
+{
+"tipo": "fala",
+"cap": "DIA 3 · POEIRA VENENOSA NA ECLUSA",
+"sp": "PARAFUSO",
+"texto": "Filtro saturado por regolito tóxico. Oxigênio da câmara despencando. Cinquenta e dois por cento.",
+"plano": "Parafuso de perfil esquerdo abaixado diante do painel inferior da eclusa, garra direita segurando a trava da tampa; selo na tela: SOL 3 · COMIDA: 88 DIAS · OXIGÊNIO: 52%.",
+"i": 46,
+"s": 325.38,
+"e": 330.22
+},
+{
+"tipo": "fala",
+"cap": "DIA 3 · POEIRA VENENOSA NA ECLUSA",
+"sp": "LUNA",
+"texto": "Antony! O alarme biológico da tua base tá apitando no meu rádio! Para de respirar pela boca, gênio, e não arranca o filtro antes de purgar o duto!",
+"plano": "close lateral no rádio caído no chão da eclusa vibrando com a voz urgente de Luna enquanto poeira âmbar baixa em volta.",
+"i": 47,
+"s": 330.22,
+"e": 341.38
+},
+{
+"tipo": "fala",
+"cap": "DIA 3 · POEIRA VENENOSA NA ECLUSA",
+"sp": "ANTONY",
+"texto": "Que purga?! Essa névoa não me deixa ver nada nesse painel!",
+"plano": "Antony em 3/4 direito ajoelhado na eclusa, respiração ofegante, mão direita tateando os tubos debaixo do purificador.",
+"i": 48,
+"s": 341.38,
+"e": 345.02
+},
+{
+"tipo": "fala",
+"cap": "DIA 3 · POEIRA VENENOSA NA ECLUSA",
+"sp": "LUNA",
+"texto": "Encolhe o braço atrás do cano grosso, bem embaixo do risco de tinta branca! A válvula azul tá escondida ali! Gira pra esquerda agora!",
+"plano": "close lateral na mão enluvada de Antony deslizando atrás do cano metálico até tocar um risco fino de tinta branca e girar a válvula azul.",
+"i": 49,
+"s": 345.02,
+"e": 354.44
+},
+{
+"tipo": "acao",
+"cap": "DIA 3 · POEIRA VENENOSA NA ECLUSA",
+"plano": "um jato violento de ar comprimido sopra para fora pelo duto de escape; a névoa âmbar desaparece da eclusa e a luz muda de âmbar para verde.",
+"s": 354.44,
+"e": 357.58
+},
+{
+"tipo": "fala",
+"cap": "DIA 3 · POEIRA VENENOSA NA ECLUSA",
+"sp": "PARAFUSO",
+"texto": "Pressão estabilizada. Oxigênio subindo para sessenta e nove por cento. Porta automática destravada.",
+"plano": "a porta automática da eclusa desliza aberta; Parafuso em 3/4 esquerdo estende o braço mecânico para ajudar Antony a se levantar.",
+"i": 50,
+"s": 357.58,
+"e": 363.22
+},
+{
+"tipo": "fala",
+"cap": "DIA 3 · POEIRA VENENOSA NA ECLUSA",
+"sp": "ANTONY",
+"texto": "Valeu, Parafuso... e obrigado pelo gosto de ferrugem queimada que nunca mais vai sair da minha garganta.",
+"plano": "Antony de perfil direito sentando devagar no degrau do corredor fora da eclusa, mão esquerda limpando a poeira do rosto.",
+"i": 51,
+"s": 363.22,
+"e": 369.46
+},
+{
+"tipo": "fala",
+"cap": "DIA 3 · POEIRA VENENOSA NA ECLUSA",
+"sp": "PARAFUSO",
+"texto": "Segundo meu sensor químico, o gosto é de tijolo molhado com pilha vazando. Nada mal para um terceiro dia.",
+"plano": "Parafuso em 3/4 esquerdo parado diante de Antony no corredor com portas automáticas, visor piscando em azul calmo.",
+"i": 52,
+"s": 369.46,
+"e": 374.92
+},
+{
+"tipo": "fala",
+"cap": "DIA 3 · POEIRA VENENOSA NA ECLUSA",
+"sp": "NARRADOR",
+"texto": "Você tenta rir para quebrar o susto, mas seu olho volta para dentro da eclusa aberta. Lá está o risco fino de tinta branca atrás do cano. Uma marca de oficina que não existe em manual nenhum.",
+"plano": "Antony de perfil direito virando o rosto para a eclusa, olhar fixo no risco branco escondido atrás do tubo.",
+"i": 53,
+"s": 374.92,
+"e": 384.16
+},
+{
+"tipo": "fala",
+"cap": "DIA 3 · POEIRA VENENOSA NA ECLUSA",
+"sp": "NARRADOR",
+"texto": "Se a Luna está isolada na Base Boreal, a quarenta quilômetros de distância... como ela sabia até de um risco de tinta escondido dentro da sua eclusa?",
+"plano": "Antony em 3/4 esquerdo segurando o rádio silencioso na mão direita no meio do corredor.",
+"i": 54,
+"s": 384.16,
+"e": 392.02
+},
+{
+"tipo": "fala",
+"cap": "DIA 4 · A ÚLTIMA CHANCE NA ESTUFA",
+"sp": "NARRADOR",
+"texto": "Sol quatro. Você entra na estufa, o único pedaço vivo de verde no meio de um deserto de pedra morta.",
+"plano": "Antony de perfil esquerdo entrando pela porta da estufa, caminhando devagar entre prateleiras metálicas com mudas pequenas de batata e soja; selo na tela: SOL 4 · COMIDA: 87 DIAS.",
+"i": 55,
+"s": 392.02,
+"e": 396.98
+},
+{
+"tipo": "fala",
+"cap": "DIA 4 · A ÚLTIMA CHANCE NA ESTUFA",
+"sp": "NARRADOR",
+"texto": "Como o regolito tóxico lá fora mata qualquer raiz, essas bandejas hidropônicas com água reciclada são tudo o que existe. A ração acaba em oitenta e sete dias. Sem essa colheita, você não chega vivo nem na metade dos quinhentos dias do resgate.",
+"plano": "Antony em 3/4 direito parado ao lado de uma bandeja hidropônica, mão direita tocando de leve a borda do recipiente plástico.",
+"i": 56,
+"s": 396.98,
+"e": 409.3
+},
+{
+"tipo": "acao",
+"cap": "DIA 4 · A ÚLTIMA CHANCE NA ESTUFA",
+"plano": "as lâmpadas roxas da estufa piscam e morrem; o termômetro digital na parede despenca de vinte e um para três graus, e uma crosta fina de gelo branco começa a cobrir o vidro interno.",
+"s": 409.3,
+"e": 412.58
+},
+{
+"tipo": "fala",
+"cap": "DIA 4 · A ÚLTIMA CHANCE NA ESTUFA",
+"sp": "PARAFUSO",
+"texto": "Quarto sistema quebrado. Aquecimento e irrigação da estufa sem energia. Com menos sessenta graus lá fora, todas as mudas congelam em vinte minutos.",
+"plano": "Parafuso de perfil direito parado na entrada da estufa, visor exibindo um floco de gelo âmbar piscando.",
+"i": 57,
+"s": 412.58,
+"e": 420.3
+},
+{
+"tipo": "fala",
+"cap": "DIA 4 · A ÚLTIMA CHANCE NA ESTUFA",
+"sp": "ANTONY",
+"texto": "Não, não, não! Minhas batatas não! Me traz o cabo grosso reserva do corredor!",
+"plano": "Antony ajoelhado de perfil esquerdo diante do quadro elétrico da estufa, mão direita abrindo a tampa metálica.",
+"i": 58,
+"s": 420.3,
+"e": 424.76
+},
+{
+"tipo": "fala",
+"cap": "DIA 4 · A ÚLTIMA CHANCE NA ESTUFA",
+"sp": "NARRADOR",
+"texto": "Você não perde um segundo. Anda firme até o corredor, pega o cabo reserva no suporte da parede e puxa a ligação direta até o quadro da estufa.",
+"plano": "Antony de perfil direito voltando do corredor com portas automáticas para a estufa, mão direita segurando o plugue grosso do cabo amarelo.",
+"i": 59,
+"s": 424.76,
+"e": 432.06
+},
+{
+"tipo": "fala",
+"cap": "DIA 4 · A ÚLTIMA CHANCE NA ESTUFA",
+"sp": "ANTONY",
+"texto": "Segura a tampa, Parafuso. Se esse desvio der faísca, pelo menos esquenta as folhas.",
+"plano": "Antony ajoelhado em 3/4 esquerdo diante do painel da estufa encaixando o cabo com a mão direita; Parafuso de perfil direito segura a portinhola aberta.",
+"i": 60,
+"s": 432.06,
+"e": 436.86
+},
+{
+"tipo": "acao",
+"cap": "DIA 4 · A ÚLTIMA CHANCE NA ESTUFA",
+"plano": "Antony aperta o interruptor âmbar; as lâmpadas roxas acendem de golpe e o aquecedor sopra ar quente fazendo o gelo no vidro derreter em gotas.",
+"s": 436.86,
+"e": 439.3
+},
+{
+"tipo": "fala",
+"cap": "DIA 4 · A ÚLTIMA CHANCE NA ESTUFA",
+"sp": "PARAFUSO",
+"texto": "Temperatura voltando para dezenove graus. Cultivo salvo. Posso batizar aquela muda mais alta de Jantar Número Um?",
+"plano": "Parafuso em 3/4 direito apontando a garra para a muda verde mais alta na prateleira iluminada.",
+"i": 61,
+"s": 439.3,
+"e": 445.06
+},
+{
+"tipo": "fala",
+"cap": "DIA 4 · A ÚLTIMA CHANCE NA ESTUFA",
+"sp": "ANTONY",
+"texto": "Se ela sobreviver até sexta-feira, eu dou até sobrenome pra ela.",
+"plano": "Antony de perfil esquerdo sorrindo curto enquanto fecha o quadro da estufa, mas a mão direita congela ao encostar em algo caído atrás do trilho metálico.",
+"i": 62,
+"s": 445.06,
+"e": 449.24
+},
+{
+"tipo": "fala",
+"cap": "DIA 4 · A ÚLTIMA CHANCE NA ESTUFA",
+"sp": "NARRADOR",
+"texto": "Você abaixa o olhar e pega um único objeto preso no vão do quadro elétrico. É um crachá de geologia rachado.",
+"plano": "close lateral na mão esquerda de Antony levantando um crachá plástico com foto desbotada, símbolo da Base Boreal e o nome LUNA.",
+"i": 63,
+"s": 449.24,
+"e": 454.46
+},
+{
+"tipo": "fala",
+"cap": "DIA 4 · A ÚLTIMA CHANCE NA ESTUFA",
+"sp": "ANTONY",
+"texto": "Parafuso... passa o leitor nesse chip. Agora.",
+"plano": "Antony em 3/4 direito segurando o crachá na altura do visor azul de Parafuso dentro da estufa.",
+"i": 64,
+"s": 454.46,
+"e": 457.64
+},
+{
+"tipo": "fala",
+"cap": "DIA 4 · A ÚLTIMA CHANCE NA ESTUFA",
+"sp": "PARAFUSO",
+"texto": "Transferência temporária para a Base Ares emitida cinco dias antes da decolagem. Último uso registrado neste corredor... na manhã em que a nave partiu.",
+"plano": "Parafuso de perfil esquerdo projetando uma luz azul sobre o crachá na mão de Antony.",
+"i": 65,
+"s": 457.64,
+"e": 465.28
+},
+{
+"tipo": "fala",
+"cap": "DIA 4 · A ÚLTIMA CHANCE NA ESTUFA",
+"sp": "ANTONY",
+"texto": "Luna! Responde esse rádio! Por que o seu crachá tá caído dentro da minha estufa?!",
+"plano": "Antony de perfil direito segurando o rádio perto do rosto na estufa, mão esquerda apertando o crachá com força.",
+"i": 66,
+"s": 465.28,
+"e": 469.68
+},
+{
+"tipo": "acao",
+"cap": "DIA 4 · A ÚLTIMA CHANCE NA ESTUFA",
+"plano": "o rádio solta apenas estática grossa misturada ao som de uma respiração pesada dentro de um capacete espacial; logo depois o sinal corta seco.",
+"s": 469.68,
+"e": 473.14
+},
+{
+"tipo": "fala",
+"cap": "DIA 4 · A ÚLTIMA CHANCE NA ESTUFA",
+"sp": "NARRADOR",
+"texto": "O estômago vira do avesso. Se o crachá da Luna está na sua estufa e foi usado no dia da partida... onde ela está escondida de verdade?",
+"plano": "Antony em 3/4 esquerdo imóvel entre as prateleiras verdes da estufa, mão direita baixando o rádio devagar.",
+"i": 67,
+"s": 473.14,
+"e": 480.28
+},
+{
+"tipo": "fala",
+"cap": "DIA 5 · QUARENTA METROS",
+"sp": "NARRADOR",
+"texto": "Sol cinco. Na sala de controle, o quinto alarme dispara antes mesmo de o sol fraco clarear a poeira lá fora.",
+"plano": "sala de controle sob luz de alerta amarela; Antony de perfil esquerdo sentado diante do monitor 2D; selo na tela: SOL 5 · COMIDA: 86 DIAS · OXIGÊNIO: 61%.",
+"i": 68,
+"s": 480.28,
+"e": 486.0
+},
+{
+"tipo": "fala",
+"cap": "DIA 5 · QUARENTA METROS",
+"sp": "PARAFUSO",
+"texto": "Quinto sistema comprometido: a trava remota da eclusa falhou e mudou para controle manual. Além disso, terminei de decodificar os arquivos da decolagem.",
+"plano": "Parafuso em 3/4 direito ao lado do console da sala de controle, garra esquerda apontando para duas janelas abertas no monitor 2D.",
+"i": 69,
+"s": 486.0,
+"e": 493.84
+},
+{
+"tipo": "fala",
+"cap": "DIA 5 · QUARENTA METROS",
+"sp": "ANTONY",
+"texto": "Abre tudo na tela. Eu quero ver a verdade.",
+"plano": "Antony de perfil esquerdo inclinando o tronco para o monitor 2D, mão direita apoiada na mesa.",
+"i": 70,
+"s": 493.84,
+"e": 496.18
+},
+{
+"tipo": "fala",
+"cap": "DIA 5 · QUARENTA METROS",
+"sp": "PARAFUSO",
+"texto": "Primeiro arquivo: a Base Boreal foi evacuada com cem por cento da tripulação. Não ficou ninguém a quarenta quilômetros.",
+"plano": "close no monitor 2D mostrando mapa de Marte com Base Boreal marcada em cinza: EVACUAÇÃO COMPLETA.",
+"i": 71,
+"s": 496.18,
+"e": 502.06
+},
+{
+"tipo": "fala",
+"cap": "DIA 5 · QUARENTA METROS",
+"sp": "PARAFUSO",
+"texto": "Segundo arquivo: o código manual digitado para trancar você no depósito no dia da partida pertence ao crachá da geóloga Luna.",
+"plano": "Antony em 3/4 esquerdo recuando devagar na cadeira da sala de controle, mão esquerda cobrindo a boca em choque.",
+"i": 72,
+"s": 502.06,
+"e": 508.42
+},
+{
+"tipo": "fala",
+"cap": "DIA 5 · QUARENTA METROS",
+"sp": "ANTONY",
+"texto": "Foi ela?! Ela me trancou no depósito de propósito e me condenou a ficar preso aqui?!",
+"plano": "Antony de perfil direito levantando da cadeira e andando firme para fora da sala de controle pelos corredores com portas automáticas.",
+"i": 73,
+"s": 508.42,
+"e": 513.42
+},
+{
+"tipo": "fala",
+"cap": "DIA 5 · QUARENTA METROS",
+"sp": "NARRADOR",
+"texto": "Você atravessa o corredor até a eclusa enquanto o rádio volta a gritar no seu cinto. Agora voltamos exatamente ao momento em que tudo começou.",
+"plano": "Antony em 3/4 direito chegando à eclusa sob luz âmbar de emergência piscando; Parafuso para de perfil esquerdo logo atrás dele.",
+"i": 74,
+"s": 513.42,
+"e": 521.06
+},
+{
+"tipo": "fala",
+"cap": "DIA 5 · QUARENTA METROS",
+"sp": "LUNA",
+"texto": "Antony, meu oxigênio acabou! Abre a eclusa agora!",
+"plano": "close lateral no rádio preso ao cinto de Antony, voz limpa e sem nenhuma estática.",
+"i": 75,
+"s": 521.06,
+"e": 524.74
+},
+{
+"tipo": "fala",
+"cap": "DIA 5 · QUARENTA METROS",
+"sp": "PARAFUSO",
+"texto": "Antony, não aperta. O sinal dela nunca veio de quarenta quilômetros. Olha a leitura de distância.",
+"plano": "Parafuso de perfil esquerdo erguendo o visor azul; gráfico 2D mostra a distância do sinal caindo de quarenta metros até zero.",
+"i": 76,
+"s": 524.74,
+"e": 529.38
+},
+{
+"tipo": "acao",
+"cap": "DIA 5 · QUARENTA METROS",
+"plano": "o painel da eclusa pisca âmbar com o aviso ACESSO EXTERNO SOLICITADO; duas batidas secas fazem o vidro embaçado da porta vibrar.",
+"s": 529.38,
+"e": 531.52
+},
+{
+"tipo": "fala",
+"cap": "DIA 5 · QUARENTA METROS",
+"sp": "ANTONY",
+"texto": "Você mentiu desde o primeiro dia! A Base Boreal tá vazia! Foi você que digitou o código pra me trancar no depósito antes da nave sair!",
+"plano": "Antony em 3/4 direito parado diante da porta pesada da eclusa, mão direita pairando a dois dedos do botão verde de abertura.",
+"i": 77,
+"s": 531.52,
+"e": 539.94
+},
+{
+"tipo": "fala",
+"cap": "DIA 5 · QUARENTA METROS",
+"sp": "LUNA",
+"texto": "Eu tranquei você pra salvar a sua vida, Antony! A Horizonte-Quatro não levou só a tripulação de volta pra Terra!",
+"plano": "close lateral na mão direita de Antony tremendo de leve diante do botão verde iluminado na parede da eclusa.",
+"i": 78,
+"s": 539.94,
+"e": 546.96
+},
+{
+"tipo": "fala",
+"cap": "DIA 5 · QUARENTA METROS",
+"sp": "LUNA",
+"texto": "Eles tiraram alguma coisa debaixo do gelo no último dia... e rasgaram o protocolo de quarentena antes de subir! Por isso eu fugi do embarque! Abre antes que meu traje zere a menos sessenta graus!",
+"plano": "Antony de perfil direito encarando o painel âmbar da eclusa enquanto outra batida pesada ecoa do lado de fora.",
+"i": 79,
+"s": 546.96,
+"e": 561.66
+},
+{
+"tipo": "fala",
+"cap": "DIA 5 · QUARENTA METROS",
+"sp": "NARRADOR",
+"texto": "A única outra humana em Marte está ficando sem ar a centímetros de você... mas foi ela quem roubou a sua chance de voltar pra casa. E ninguém sabe o que ela trouxe no traje.",
+"plano": "Antony em 3/4 direito imóvel diante do painel da eclusa, Parafuso em 3/4 esquerdo ao fundo aguardando o comando; selo na tela: SOL 5 · COMIDA: 86 DIAS · OXIGÊNIO: 61%.",
+"i": 80,
+"s": 561.66,
+"e": 570.46
+},
+{
+"tipo": "fala",
+"cap": "DIA 5 · QUARENTA METROS",
+"sp": "NARRADOR",
+"texto": "Você aperta o botão e deixa a Luna entrar... ou deixa o segredo dela congelar do lado de fora? Inscreve no canal e assiste ao Episódio Dois para descobrir o que aconteceu quando essa porta abriu.",
+"plano": "close lateral na ponta do dedo indicador direito de Antony tocando o botão verde da eclusa; corte seco para tela preta.",
+"i": 81,
+"s": 570.46,
+"e": 579.58
+}
+]
